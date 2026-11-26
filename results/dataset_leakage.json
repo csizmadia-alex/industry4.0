@@ -1,0 +1,757 @@
+{
+  "dataset": "data/raw/casting_data",
+  "n_train": 6633,
+  "n_test": 715,
+  "near_corr_threshold": 0.999,
+  "thumbnail_px": 32,
+  "baseline_train_to_other_train_lookalike_rate": 0.034,
+  "test_median_max_corr_to_train": 0.9826,
+  "train_files_with_an_exact_twin_inside_train": 0,
+  "test_exact_duplicates_of_train": 64,
+  "test_exact_duplicates_by_class": {
+    "ok_front": 64,
+    "def_front": 0
+  },
+  "test_near_or_exact_duplicates_of_train": 82,
+  "test_near_duplicates_by_class": {
+    "ok_front": 73,
+    "def_front": 9
+  },
+  "eval_all_test": {
+    "n": 715,
+    "tp": 450,
+    "fn": 3,
+    "fp": 0,
+    "tn": 262,
+    "accuracy": 0.9958,
+    "fn_rate": 0.0066,
+    "fn_rate_ci95": [
+      0.0023,
+      0.0193
+    ],
+    "fp_rate": 0.0,
+    "fp_rate_ci95": [
+      0.0,
+      0.0145
+    ]
+  },
+  "eval_without_exact_duplicates": {
+    "n": 651,
+    "tp": 450,
+    "fn": 3,
+    "fp": 0,
+    "tn": 198,
+    "accuracy": 0.9954,
+    "fn_rate": 0.0066,
+    "fn_rate_ci95": [
+      0.0023,
+      0.0193
+    ],
+    "fp_rate": 0.0,
+    "fp_rate_ci95": [
+      0.0,
+      0.019
+    ]
+  },
+  "eval_without_exact_or_near_duplicates": {
+    "n": 633,
+    "tp": 441,
+    "fn": 3,
+    "fp": 0,
+    "tn": 189,
+    "accuracy": 0.9953,
+    "fn_rate": 0.0068,
+    "fn_rate_ci95": [
+      0.0023,
+      0.0197
+    ],
+    "fp_rate": 0.0,
+    "fp_rate_ci95": [
+      0.0,
+      0.0199
+    ]
+  },
+  "note": "Near duplicates are an approximation (thumbnail correlation >= 0.999). 'rows' lists duplicates and misclassified files.",
+  "rows": [
+    {
+      "path": "test/def_front/cast_def_0_150.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": false,
+      "max_corr_to_train": 0.95158,
+      "correct": false
+    },
+    {
+      "path": "test/def_front/cast_def_0_1591.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": false,
+      "max_corr_to_train": 0.9509,
+      "correct": false
+    },
+    {
+      "path": "test/def_front/cast_def_0_193.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99991,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_2102.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": false,
+      "max_corr_to_train": 0.86921,
+      "correct": false
+    },
+    {
+      "path": "test/def_front/cast_def_0_2211.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99987,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_2376.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99948,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_283.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99952,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_450.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99973,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_504.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99969,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_514.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99902,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/cast_def_0_588.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.9997,
+      "correct": true
+    },
+    {
+      "path": "test/def_front/new__0_6647.jpeg",
+      "y": 1,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99931,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1001.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1002.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1003.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1019.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1020.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1021.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1022.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1026.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1028.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1031.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1040.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1066.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1069.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1077.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1088.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1092.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1093.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1095.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1096.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1120.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1121.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1127.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1132.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1134.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1137.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1140.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1144.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1160.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1165.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1169.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1171.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1172.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1173.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1176.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1180.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1200.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1202.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1203.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1207.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1209.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1210.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1213.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1218.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_1958.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99921,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_2273.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.9995,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_2841.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99942,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_5533.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99947,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_5560.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99938,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_5809.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99909,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_5815.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99994,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_62.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99955,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_863.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_864.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_869.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_880.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_897.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_903.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_904.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_907.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_925.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_927.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_932.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_935.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_937.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_942.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_952.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_960.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_973.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_975.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_976.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_989.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_9925.jpeg",
+      "y": 0,
+      "exact": false,
+      "near": true,
+      "max_corr_to_train": 0.99979,
+      "correct": true
+    },
+    {
+      "path": "test/ok_front/cast_ok_0_998.jpeg",
+      "y": 0,
+      "exact": true,
+      "near": true,
+      "max_corr_to_train": 1.0,
+      "correct": true
+    }
+  ]
+}

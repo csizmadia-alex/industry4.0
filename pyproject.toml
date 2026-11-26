@@ -1,0 +1,30 @@
+[project]
+name = "industry4"
+version = "0.1.0"
+description = "MQTT-based casting-defect inspection cell (CPS coursework project)"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.9",
+    "torchvision>=0.20",
+    "grad-cam>=1.5",
+    "paho-mqtt>=2.1",
+    "streamlit>=1.38",
+    "pydantic>=2.8",
+    "pandas>=2.2",
+    "pyyaml>=6.0",
+    "pillow>=10.4",
+    "plotly>=5.24",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.9",
+    "matplotlib>=3.8",
+    "asyncua>=1.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-timeout>=2.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

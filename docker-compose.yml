@@ -1,0 +1,13 @@
+services:
+  mqtt-broker:
+    image: eclipse-mosquitto:2
+    container_name: cell1-mqtt-broker
+    ports:
+      - "127.0.0.1:1883:1883"      # loopback only: the broker allows anonymous clients (assumption A5)
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto-data:/mosquitto/data
+    restart: unless-stopped
+
+volumes:
+  mosquitto-data:

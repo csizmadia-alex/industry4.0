@@ -1,0 +1,48 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+data/raw/*
+!data/raw/.gitkeep
+# the Kaggle casting dataset actually used by the code (300x300, 87 MB, CC BY-NC-ND 4.0, unmodified copy) IS versioned; see data/README.md
+!data/raw/casting_data/
+
+models/*.pt
+models/*.pth
+!models/.gitkeep
+# the shipped checkpoint (6 MB) IS versioned so the repo runs without a 4-minute training step; see models/README.md
+!models/mobilenet_v3_small_casting_v1.pt
+
+artifacts/
+!artifacts/.gitkeep
+!artifacts/heatmaps/.gitkeep
+
+logs/
+!logs/.gitkeep
+
+*.db
+*.sqlite
+*.sqlite3
+
+.streamlit/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Raw per-run experiment output (regenerable via scripts/run_experiments.py);
+# keep only the top-level summaries in results/
+results/*/
+!results/*.json
+
+# Logs, local DBs, editor/OS noise
+*.log
+*.jsonl
+.DS_Store
+.idea/
+.vscode/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/

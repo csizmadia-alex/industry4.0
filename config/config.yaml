@@ -1,0 +1,88 @@
+# Centralized configuration for the inspection cell CPS.
+# Nothing in src/ should hardcode these values.
+# Any key can be overridden for experiments with the CELL_CONFIG_OVERRIDE env var
+# (JSON, deep-merged), see src/industry4/config.py.
+
+mqtt:
+  host: "localhost"
+  port: 1883
+  client_id_prefix: "cell1"
+  keepalive_s: 5
+  qos_data: 1                              # frame / result / state topics
+  persistent_sessions: true                # clean_session=False for subscribers
+  tcp_nodelay: true                        # disable Nagle: avoids the Nagle x delayed-ACK stall (~40 ms), see report E2
+
+topics:
+  frame: "factory/cell1/camera/frame"                   # conveyor -> edge   (image + t_emit)
+  truth: "factory/cell1/sim/truth"                      # SIMULATION ONLY ground truth, never read by plant components
+  inspection_result: "factory/cell1/inspection/result"  # edge -> processor
+  inspection_explanation: "factory/cell1/inspection/explanation"  # Grad-CAM, async after the result
+  inspection_error: "factory/cell1/inspection/error"
+  state_cell: "factory/cell1/state/cell"                # retained
+  actuator_reject: "factory/cell1/actuator/reject"      # simulated diverter command
+  cmd_line: "factory/cell1/cmd/line"                    # retained: {"run": bool}
+  metrics_latency: "factory/cell1/metrics/latency"
+  health: "factory/cell1/health"                        # + "/<component>", retained, LWT
+  admin_chaos: "factory/cell1/admin/chaos"              # operator / fault-injection commands
+  admin_operator: "factory/cell1/admin/operator"        # human-in-the-loop: {"cmd": "ack_reset"}
+
+conveyor:
+  parts_per_second: 2.0
+  defect_rate: 0.02                        # fraction of NOK parts physically present on the belt
+  source: "real"                           # real | synthetic | auto (auto silently falls back to synthetic images when the data is missing)
+  seed: 42
+  jpeg_quality: 85
+
+model:
+  architecture: "mobilenet_v3_small"
+  checkpoint_path: "models/mobilenet_v3_small_casting_v1.pt"   # trained on the real Kaggle casting images (see models/README.md)
+  image_size: 224
+  torch_threads: 2
+  decision_threshold: 0.5                  # p_nok >= threshold -> NOK
+  gradcam_low_confidence_band: [0.2, 0.8]  # also explain uncertain calls
+  explain_mode: process                    # Grad-CAM: process (own GIL + model; default) | thread | inline (blocks the inference loop); e8 compares all three
+  queue_max: 15                            # bounded input queue of the edge node (backpressure), sized from the latency budget:
+                                           # 0.2 s / ~13 ms loaded service time (e2) ~ 15; e2/e2x override it to 200 as the "oversized queue"
+                                           # baseline, e2q compares 10/15/20 (report 7.3)
+  max_frame_age_ms: 1500                   # stale-frame policy: older frames are dropped, not classified (0 = off)
+
+dashboard:
+  stale_after_s: 3                         # last state older than this (published at 1 Hz) -> banner shows UNKNOWN, no ack button
+
+state_machine:
+  # Thresholds chosen from the binomial false-alarm analysis in docs/jelentes.md
+  # (window N=50, baseline reject rate ~2 %): P(false DEGRADED) ~ 4.8e-4 per evaluation.
+  window_size: 50                          # rolling window, in parts
+  running_max_reject_rate: 0.10            # rate <= this -> RUNNING
+  degraded_max_reject_rate: 0.25           # rate <= this -> DEGRADED, above -> STOPPED (line interlock)
+  hysteresis_evals: 3                      # consecutive evaluations required to change state
+  min_window_fill: 20                      # no verdict before this many parts
+  heartbeat_timeout_s: 4                   # missing edge heartbeat -> OFFLINE
+  result_timeout_s: 10                     # no result while line should run -> OFFLINE
+  probe_interval_s: 10                     # OFFLINE with a live edge heartbeat: release the belt this often ...
+  probe_window_s: 5                        # ... for this long, to obtain the one result that restores the cell
+  offline_stops_line: true                 # OFFLINE (no inspection path) -> belt interlock, so no uninspected part is produced (report 7.5)
+  link_loss_offline: true                  # broker link lost -> OFFLINE (fail-safe: no inspection path), reason names the cause
+  cusum_p0: 0.03                           # CUSUM reference (expected baseline reject rate incl. false alarms)
+  cusum_k: 0.05                            # CUSUM drift allowance (anomaly detector, bonus)
+  cusum_h: 2.5                             # CUSUM alarm threshold
+
+opcua:                                     # OPC UA semantic device model (bridge from MQTT), see opcua_bridge.py
+  endpoint: "opc.tcp://127.0.0.1:4840/industry4/cell1"   # loopback only: anonymous, unencrypted (assumption A5)
+  namespace_uri: "urn:industry4:casting-inspection-cell"
+
+paths:
+  logs_dir: "logs"
+  sqlite_path: "logs/cell_state.db"
+  heatmaps_dir: "artifacts/heatmaps"
+  data_dir: "data/raw"
+  results_dir: "results"
+
+economics:
+  # ALL values below are explicit assumptions (see docs/jelentes.md, "Gazdasági érték"):
+  part_value_eur: 12.0                     # value of a raw casting
+  cnc_cost_per_part_eur: 38.0              # machining cost wasted on a defective part that slipped through
+  human_miss_rate: 0.15                    # literature value for manual visual inspection (assumption)
+  ai_miss_rate: 0.0066                     # measured: 3 missed / 453 defective in the Kaggle test split (95 % CI 0.2-1.9 %)
+  parts_per_shift: 4000
+  defect_rate: 0.02

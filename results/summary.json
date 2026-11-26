@@ -1,0 +1,3748 @@
+{
+  "e1": {
+    "components_ms": {
+      "hop1_ms": {
+        "n": 500,
+        "mean": 1.4481968280000002,
+        "std": 0.37452852921853574,
+        "min": 0.333806,
+        "p50": 1.3625310000000002,
+        "p95": 2.2010498,
+        "p99": 2.3739357599999993,
+        "max": 2.746244
+      },
+      "queue_ms": {
+        "n": 500,
+        "mean": 0.28024540000000003,
+        "std": 0.10898407454606072,
+        "min": 0.057108,
+        "p50": 0.26354500000000003,
+        "p95": 0.4614475499999999,
+        "p99": 0.5791088599999994,
+        "max": 1.312951
+      },
+      "edge_ms": {
+        "n": 500,
+        "mean": 8.091265308,
+        "std": 1.3422247578476876,
+        "min": 4.4892,
+        "p50": 7.7587139999999994,
+        "p95": 11.511976599999997,
+        "p99": 12.31760812,
+        "max": 14.218592
+      },
+      "hop2_ms": {
+        "n": 500,
+        "mean": 0.65275855,
+        "std": 0.09194323705663406,
+        "min": 0.271362,
+        "p50": 0.6645405,
+        "p95": 0.7821388499999999,
+        "p99": 0.8234575399999999,
+        "max": 0.916792
+      },
+      "e2e_obs_ms": {
+        "n": 500,
+        "mean": 10.472466086,
+        "std": 1.526421666338573,
+        "min": 5.289525,
+        "p50": 10.0989215,
+        "p95": 13.75037125,
+        "p99": 14.98383831,
+        "max": 17.051019
+      },
+      "act_ms": {
+        "n": 6,
+        "mean": 11.196978166666668,
+        "std": 1.2955668089778183,
+        "min": 10.424773,
+        "p50": 10.7599165,
+        "p95": 13.098122,
+        "p99": 13.6604396,
+        "max": 13.801019
+      }
+    },
+    "flow": {
+      "emitted": 500,
+      "processed": 500,
+      "dropped_overflow": 0,
+      "dropped_stale": 0,
+      "other_error": 0,
+      "unaccounted": 0
+    },
+    "processor_e2e_ms": {
+      "n": 500,
+      "mean": 11.059221134,
+      "std": 4.186874379636923,
+      "min": 5.322243,
+      "p50": 10.134336000000001,
+      "p95": 14.640323749999999,
+      "p99": 33.85400141999999,
+      "max": 50.698625
+    },
+    "cell_log_violations": [],
+    "transitions": [
+      [
+        "INIT",
+        "RUNNING",
+        "rate 0.000 over 22 parts"
+      ],
+      [
+        "RUNNING",
+        "OFFLINE",
+        "broker link lost"
+      ]
+    ],
+    "classifier_agreement_with_truth": 1.0,
+    "jitter_e2e_ms_std": 1.526421666338573,
+    "emit_period_ms": {
+      "n": 499,
+      "mean": 499.9999938897796,
+      "std": 0.19521500482833318,
+      "min": 499.372248,
+      "p50": 499.9997,
+      "p95": 500.3144585,
+      "p99": 500.48079002000003,
+      "max": 500.663481
+    },
+    "cpu": {
+      "governor": "powersave",
+      "energy_performance_preference": "balance_performance",
+      "cpuinfo_max_khz": "4400000",
+      "freq_busiest_core_mean_mhz": 1437.0,
+      "freq_all_cores_mean_mhz": 685.0,
+      "freq_min_mhz": 396.0,
+      "freq_max_mhz": 4400.0,
+      "freq_samples": 519
+    }
+  },
+  "e1b": {
+    "off": {
+      "hop1_ms": {
+        "n": 300,
+        "mean": 3.00578638,
+        "std": 4.416621281324676,
+        "min": 0.348667,
+        "p50": 2.403824,
+        "p95": 3.2781775000000004,
+        "p99": 30.66702216999999,
+        "max": 39.406916
+      },
+      "queue_ms": {
+        "n": 300,
+        "mean": 0.3290435066666667,
+        "std": 0.11101501426086965,
+        "min": 0.052053,
+        "p50": 0.317811,
+        "p95": 0.48897505,
+        "p99": 0.7202596199999997,
+        "max": 0.913411
+      },
+      "edge_ms": {
+        "n": 300,
+        "mean": 9.104219556666667,
+        "std": 1.9039301497099772,
+        "min": 4.480292,
+        "p50": 8.186683500000001,
+        "p95": 11.7805005,
+        "p99": 12.459232599999996,
+        "max": 15.568446
+      },
+      "hop2_ms": {
+        "n": 300,
+        "mean": 33.06041716666667,
+        "std": 3.471933343006222,
+        "min": 26.691701,
+        "p50": 33.432066000000006,
+        "p95": 35.843739500000005,
+        "p99": 36.71796133,
+        "max": 74.352532
+      },
+      "e2e_obs_ms": {
+        "n": 300,
+        "mean": 45.49946661,
+        "std": 5.271548972048477,
+        "min": 41.816779,
+        "p50": 44.586374000000006,
+        "p95": 46.575135350000004,
+        "p99": 74.21612893,
+        "max": 84.241388
+      }
+    },
+    "on": {
+      "hop1_ms": {
+        "n": 300,
+        "mean": 1.93252296,
+        "std": 0.47050759585282903,
+        "min": 0.412734,
+        "p50": 2.0277915,
+        "p95": 2.62780335,
+        "p99": 2.7936106699999996,
+        "max": 2.99343
+      },
+      "queue_ms": {
+        "n": 300,
+        "mean": 0.35320695999999996,
+        "std": 0.13519632594461092,
+        "min": 0.053913,
+        "p50": 0.3400525,
+        "p95": 0.5202764,
+        "p99": 0.7265887199999983,
+        "max": 1.364596
+      },
+      "edge_ms": {
+        "n": 300,
+        "mean": 8.809181086666667,
+        "std": 1.8720315783748365,
+        "min": 4.46443,
+        "p50": 8.050374999999999,
+        "p95": 12.10502985,
+        "p99": 13.456062759999998,
+        "max": 15.5378
+      },
+      "hop2_ms": {
+        "n": 300,
+        "mean": 0.8721276133333333,
+        "std": 2.5517384892140367,
+        "min": 0.322581,
+        "p50": 0.6637580000000001,
+        "p95": 0.8576238500000001,
+        "p99": 0.9725247799999998,
+        "max": 34.150623
+      },
+      "e2e_obs_ms": {
+        "n": 300,
+        "mean": 11.96703862,
+        "std": 3.4470206235630467,
+        "min": 5.325658,
+        "p50": 11.123438499999999,
+        "p95": 15.81976205,
+        "p99": 18.20047217999999,
+        "max": 44.967652
+      }
+    }
+  },
+  "e2": [
+    {
+      "rate": 5,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 4.9999524970593505,
+      "throughput": 5.0200666606303495,
+      "e2e": {
+        "n": 200,
+        "mean": 12.314854755,
+        "std": 6.542282082743616,
+        "min": 6.330665,
+        "p50": 10.889107,
+        "p95": 15.836615899999995,
+        "p99": 49.36385162,
+        "max": 52.425579
+      },
+      "queue": {
+        "n": 200,
+        "mean": 0.33767008000000004,
+        "std": 0.12137053469998559,
+        "min": 0.067907,
+        "p50": 0.32276099999999996,
+        "p95": 0.50415335,
+        "p99": 0.6316341199999985,
+        "max": 1.233938
+      },
+      "edge": {
+        "n": 200,
+        "mean": 8.39696705,
+        "std": 1.6652129332965344,
+        "min": 5.402189,
+        "p50": 7.804201000000001,
+        "p95": 11.821933399999999,
+        "p99": 13.047444509999991,
+        "max": 15.604565
+      },
+      "flow": {
+        "emitted": 200,
+        "processed": 200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 1727.0,
+        "freq_all_cores_mean_mhz": 769.0,
+        "freq_min_mhz": 397.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 101
+      }
+    },
+    {
+      "rate": 10,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 10.000115083233947,
+      "throughput": 10.05296956055913,
+      "e2e": {
+        "n": 200,
+        "mean": 12.115064385,
+        "std": 3.8333734744897314,
+        "min": 6.689621,
+        "p50": 11.218440000000001,
+        "p95": 15.8125619,
+        "p99": 18.368161129999766,
+        "max": 44.088833
+      },
+      "queue": {
+        "n": 200,
+        "mean": 0.33924732500000004,
+        "std": 0.1187388515375725,
+        "min": 0.059152,
+        "p50": 0.3191565,
+        "p95": 0.5331469499999998,
+        "p99": 0.661395869999999,
+        "max": 1.053939
+      },
+      "edge": {
+        "n": 200,
+        "mean": 8.922812365,
+        "std": 1.8265318679903764,
+        "min": 5.240886,
+        "p50": 8.079519000000001,
+        "p95": 12.147605149999999,
+        "p99": 12.605300839999996,
+        "max": 14.784764
+      },
+      "flow": {
+        "emitted": 200,
+        "processed": 200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 1500.0,
+        "freq_all_cores_mean_mhz": 726.0,
+        "freq_min_mhz": 397.0,
+        "freq_max_mhz": 4401.0,
+        "freq_samples": 61
+      }
+    },
+    {
+      "rate": 20,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 20.000650975961666,
+      "throughput": 20.110781205599622,
+      "e2e": {
+        "n": 200,
+        "mean": 10.323869935000003,
+        "std": 2.8178902766563665,
+        "min": 5.413605,
+        "p50": 10.14763,
+        "p95": 12.7956451,
+        "p99": 14.441428119999992,
+        "max": 44.103444
+      },
+      "queue": {
+        "n": 200,
+        "mean": 0.21625142000000003,
+        "std": 0.08247505798611277,
+        "min": 0.057893,
+        "p50": 0.21295950000000002,
+        "p95": 0.3387233499999999,
+        "p99": 0.43199024999999913,
+        "max": 0.658889
+      },
+      "edge": {
+        "n": 200,
+        "mean": 8.204604535,
+        "std": 1.2407390812793067,
+        "min": 4.36999,
+        "p50": 8.218492000000001,
+        "p95": 10.140622449999999,
+        "p99": 11.671830519999995,
+        "max": 12.330319
+      },
+      "flow": {
+        "emitted": 200,
+        "processed": 200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2776.0,
+        "freq_all_cores_mean_mhz": 1107.0,
+        "freq_min_mhz": 400.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 43
+      }
+    },
+    {
+      "rate": 40,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 40.000490288141144,
+      "throughput": 40.15567133042397,
+      "e2e": {
+        "n": 320,
+        "mean": 6.494474853125,
+        "std": 3.6396391066075635,
+        "min": 5.278123,
+        "p50": 5.778316,
+        "p95": 6.82896945,
+        "p99": 25.6246138,
+        "max": 25.786356
+      },
+      "queue": {
+        "n": 320,
+        "mean": 0.13215038437499999,
+        "std": 0.05125193043354828,
+        "min": 0.044636,
+        "p50": 0.1193265,
+        "p95": 0.2037976,
+        "p99": 0.30367841,
+        "max": 0.416913
+      },
+      "edge": {
+        "n": 320,
+        "mean": 4.419763209375001,
+        "std": 0.4486245925965599,
+        "min": 4.060609,
+        "p50": 4.3374175,
+        "p95": 4.7611415,
+        "p99": 5.59127855,
+        "max": 9.637825
+      },
+      "flow": {
+        "emitted": 320,
+        "processed": 320,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2752.0,
+        "freq_all_cores_mean_mhz": 1284.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4401.0,
+        "freq_samples": 40
+      }
+    },
+    {
+      "rate": 60,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 60.00044016022273,
+      "throughput": 60.16077252800947,
+      "e2e": {
+        "n": 480,
+        "mean": 6.008335179166667,
+        "std": 1.1605776538650192,
+        "min": 5.063662,
+        "p50": 5.823498,
+        "p95": 7.0033794,
+        "p99": 10.321661089999996,
+        "max": 17.334288
+      },
+      "queue": {
+        "n": 480,
+        "mean": 0.10305895625,
+        "std": 0.038612336596436314,
+        "min": 0.041918,
+        "p50": 0.09672249999999999,
+        "p95": 0.1720736,
+        "p99": 0.19541248999999997,
+        "max": 0.222046
+      },
+      "edge": {
+        "n": 480,
+        "mean": 4.5930150125,
+        "std": 0.7829853540827489,
+        "min": 4.120372,
+        "p50": 4.418673999999999,
+        "p95": 5.632509749999988,
+        "p99": 8.711939649999994,
+        "max": 9.286544
+      },
+      "flow": {
+        "emitted": 480,
+        "processed": 480,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2585.0,
+        "freq_all_cores_mean_mhz": 1170.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4409.0,
+        "freq_samples": 44
+      }
+    },
+    {
+      "rate": 80,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 80.00049940343052,
+      "throughput": 80.16502872016557,
+      "e2e": {
+        "n": 640,
+        "mean": 5.922833890625,
+        "std": 1.3674070549060806,
+        "min": 5.104283,
+        "p50": 5.6182435,
+        "p95": 7.157944399999994,
+        "p99": 13.13436027,
+        "max": 13.398461
+      },
+      "queue": {
+        "n": 640,
+        "mean": 0.0919853890625,
+        "std": 0.03654940955141839,
+        "min": 0.040783,
+        "p50": 0.08936050000000001,
+        "p95": 0.162275,
+        "p99": 0.17893178,
+        "max": 0.21816
+      },
+      "edge": {
+        "n": 640,
+        "mean": 4.4283247734375,
+        "std": 0.542660919935814,
+        "min": 4.045078,
+        "p50": 4.323537,
+        "p95": 4.910735399999999,
+        "p99": 7.36304813000002,
+        "max": 8.951672
+      },
+      "flow": {
+        "emitted": 640,
+        "processed": 640,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2572.0,
+        "freq_all_cores_mean_mhz": 1155.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 46
+      }
+    },
+    {
+      "rate": 80,
+      "age": 1500,
+      "queue_max": 200,
+      "offered": 80.0012673903442,
+      "throughput": 80.1911385357482,
+      "e2e": {
+        "n": 640,
+        "mean": 5.81636703125,
+        "std": 1.3179949698374398,
+        "min": 5.039704,
+        "p50": 5.556659,
+        "p95": 6.048364349999999,
+        "p99": 13.105341390000001,
+        "max": 13.375477
+      },
+      "queue": {
+        "n": 640,
+        "mean": 0.10029099375000002,
+        "std": 0.04307273578178731,
+        "min": 0.041594,
+        "p50": 0.0929635,
+        "p95": 0.1668573,
+        "p99": 0.17733352,
+        "max": 0.244119
+      },
+      "edge": {
+        "n": 640,
+        "mean": 4.348833834375,
+        "std": 0.4631421180712446,
+        "min": 4.109641,
+        "p50": 4.267694499999999,
+        "p95": 4.592728249999999,
+        "p99": 6.677485860000007,
+        "max": 10.391915
+      },
+      "flow": {
+        "emitted": 640,
+        "processed": 640,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2553.0,
+        "freq_all_cores_mean_mhz": 1186.0,
+        "freq_min_mhz": 400.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 46
+      }
+    },
+    {
+      "rate": 100,
+      "age": 0,
+      "queue_max": 10,
+      "offered": 100.00284761550485,
+      "throughput": 100.17784628148168,
+      "e2e": {
+        "n": 800,
+        "mean": 5.675147621250001,
+        "std": 1.05793558159922,
+        "min": 4.641099,
+        "p50": 5.4407915,
+        "p95": 7.316562149999991,
+        "p99": 10.68450635,
+        "max": 10.997116
+      },
+      "queue": {
+        "n": 800,
+        "mean": 0.10956059500000002,
+        "std": 0.04662170510928999,
+        "min": 0.040767,
+        "p50": 0.100605,
+        "p95": 0.17024255,
+        "p99": 0.23048837999999996,
+        "max": 0.364176
+      },
+      "edge": {
+        "n": 800,
+        "mean": 4.2600479,
+        "std": 0.5012033996336847,
+        "min": 3.975526,
+        "p50": 4.1569535,
+        "p95": 4.6598115,
+        "p99": 7.024181349999998,
+        "max": 8.939367
+      },
+      "flow": {
+        "emitted": 800,
+        "processed": 800,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2591.0,
+        "freq_all_cores_mean_mhz": 1287.0,
+        "freq_min_mhz": 397.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 100,
+      "age": 0,
+      "queue_max": 15,
+      "offered": 100.00180477600087,
+      "throughput": 100.18376394746622,
+      "e2e": {
+        "n": 800,
+        "mean": 5.7128386575,
+        "std": 1.1807581332261372,
+        "min": 4.854519,
+        "p50": 5.4184125000000005,
+        "p95": 9.787703699999993,
+        "p99": 10.59953316,
+        "max": 10.729769
+      },
+      "queue": {
+        "n": 800,
+        "mean": 0.0889722975,
+        "std": 0.03884105970487598,
+        "min": 0.039258,
+        "p50": 0.086233,
+        "p95": 0.16048685000000001,
+        "p99": 0.17508822,
+        "max": 0.255765
+      },
+      "edge": {
+        "n": 800,
+        "mean": 4.36012813,
+        "std": 0.7616732822688616,
+        "min": 3.955172,
+        "p50": 4.190128,
+        "p95": 5.324524099999997,
+        "p99": 8.81247061,
+        "max": 9.217937
+      },
+      "flow": {
+        "emitted": 800,
+        "processed": 800,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2535.0,
+        "freq_all_cores_mean_mhz": 1260.0,
+        "freq_min_mhz": 389.0,
+        "freq_max_mhz": 4406.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 100,
+      "age": 0,
+      "queue_max": 20,
+      "offered": 100.00081453729798,
+      "throughput": 100.16605694193828,
+      "e2e": {
+        "n": 800,
+        "mean": 5.9360480325000005,
+        "std": 1.157221268223437,
+        "min": 5.116552,
+        "p50": 5.6224845000000006,
+        "p95": 9.787832199999993,
+        "p99": 10.595031149999999,
+        "max": 11.014247
+      },
+      "queue": {
+        "n": 800,
+        "mean": 0.09125418,
+        "std": 0.039195247682674905,
+        "min": 0.038907,
+        "p50": 0.0878515,
+        "p95": 0.16059585,
+        "p99": 0.17539285,
+        "max": 0.195336
+      },
+      "edge": {
+        "n": 800,
+        "mean": 4.5613310425,
+        "std": 0.7615638926393427,
+        "min": 4.191882,
+        "p50": 4.367191500000001,
+        "p95": 5.703293049999999,
+        "p99": 8.85112658,
+        "max": 9.085732
+      },
+      "flow": {
+        "emitted": 800,
+        "processed": 800,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2479.0,
+        "freq_all_cores_mean_mhz": 1234.0,
+        "freq_min_mhz": 400.0,
+        "freq_max_mhz": 4410.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 100,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 100.0017806324569,
+      "throughput": 100.17657713275017,
+      "e2e": {
+        "n": 800,
+        "mean": 5.66123772125,
+        "std": 1.064398271574483,
+        "min": 4.895423,
+        "p50": 5.4106375,
+        "p95": 8.077818499999994,
+        "p99": 10.64113813,
+        "max": 10.754261
+      },
+      "queue": {
+        "n": 800,
+        "mean": 0.10482457,
+        "std": 0.04397044829224938,
+        "min": 0.0395,
+        "p50": 0.0962115,
+        "p95": 0.1664256,
+        "p99": 0.18025549999999999,
+        "max": 0.248377
+      },
+      "edge": {
+        "n": 800,
+        "mean": 4.31046884625,
+        "std": 0.6990070762234586,
+        "min": 3.970767,
+        "p50": 4.167961,
+        "p95": 4.722569199999997,
+        "p99": 8.785442549999999,
+        "max": 9.032493
+      },
+      "flow": {
+        "emitted": 800,
+        "processed": 800,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2586.0,
+        "freq_all_cores_mean_mhz": 1159.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4406.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 100,
+      "age": 1500,
+      "queue_max": 200,
+      "offered": 99.999819875168,
+      "throughput": 100.1657948117148,
+      "e2e": {
+        "n": 800,
+        "mean": 5.7638933175,
+        "std": 1.1052584189365113,
+        "min": 4.856436,
+        "p50": 5.484439500000001,
+        "p95": 8.84799945,
+        "p99": 10.59489165,
+        "max": 11.335496
+      },
+      "queue": {
+        "n": 800,
+        "mean": 0.11701262624999999,
+        "std": 0.04458705124809569,
+        "min": 0.040661,
+        "p50": 0.10819799999999999,
+        "p95": 0.17507255,
+        "p99": 0.18611003,
+        "max": 0.50083
+      },
+      "edge": {
+        "n": 800,
+        "mean": 4.386856137500001,
+        "std": 0.7624889859812235,
+        "min": 4.021679,
+        "p50": 4.1987545,
+        "p95": 5.3230685,
+        "p99": 8.65644225,
+        "max": 10.135629
+      },
+      "flow": {
+        "emitted": 800,
+        "processed": 800,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2608.0,
+        "freq_all_cores_mean_mhz": 1350.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 120,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 119.99807969037586,
+      "throughput": 120.21765612514193,
+      "e2e": {
+        "n": 960,
+        "mean": 5.805571747916667,
+        "std": 1.3204786522997236,
+        "min": 4.740864,
+        "p50": 5.420806,
+        "p95": 8.939722299999998,
+        "p99": 10.910882869999998,
+        "max": 17.138762
+      },
+      "queue": {
+        "n": 960,
+        "mean": 0.12574757708333334,
+        "std": 0.24263853080777822,
+        "min": 0.03633,
+        "p50": 0.0886895,
+        "p95": 0.16993405,
+        "p99": 1.2889540799999946,
+        "max": 3.257242
+      },
+      "edge": {
+        "n": 960,
+        "mean": 4.423389080208334,
+        "std": 0.9555647935853819,
+        "min": 3.942255,
+        "p50": 4.1545045,
+        "p95": 6.558913399999996,
+        "p99": 9.09123993,
+        "max": 10.141036
+      },
+      "flow": {
+        "emitted": 960,
+        "processed": 960,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2264.0,
+        "freq_all_cores_mean_mhz": 1198.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 56
+      }
+    },
+    {
+      "rate": 150,
+      "age": 0,
+      "queue_max": 10,
+      "offered": 150.00366391768327,
+      "throughput": 150.20246413480956,
+      "e2e": {
+        "n": 1200,
+        "mean": 5.541299850833334,
+        "std": 1.414017771638439,
+        "min": 4.627483,
+        "p50": 5.2256754999999995,
+        "p95": 7.272731699999999,
+        "p99": 12.951451499999994,
+        "max": 20.771303
+      },
+      "queue": {
+        "n": 1200,
+        "mean": 0.22967294916666664,
+        "std": 0.8773080353722597,
+        "min": 0.038376,
+        "p50": 0.08787049999999999,
+        "p95": 0.17138555,
+        "p99": 5.236294449999994,
+        "max": 9.944463
+      },
+      "edge": {
+        "n": 1200,
+        "mean": 4.273554189166666,
+        "std": 0.7203835556035978,
+        "min": 3.924961,
+        "p50": 4.133077,
+        "p95": 4.637592049999999,
+        "p99": 8.92444773,
+        "max": 10.201974
+      },
+      "flow": {
+        "emitted": 1200,
+        "processed": 1200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2496.0,
+        "freq_all_cores_mean_mhz": 1429.0,
+        "freq_min_mhz": 400.0,
+        "freq_max_mhz": 4403.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 150,
+      "age": 0,
+      "queue_max": 15,
+      "offered": 150.0014239188546,
+      "throughput": 150.26005742920614,
+      "e2e": {
+        "n": 1200,
+        "mean": 5.7456478025,
+        "std": 1.5758905039328193,
+        "min": 4.676979,
+        "p50": 5.2904995,
+        "p95": 8.82622199999999,
+        "p99": 13.388613129999998,
+        "max": 20.646209
+      },
+      "queue": {
+        "n": 1200,
+        "mean": 0.274409185,
+        "std": 0.9563087324191258,
+        "min": 0.036026,
+        "p50": 0.088138,
+        "p95": 1.2412836999999992,
+        "p99": 4.474115779999996,
+        "max": 13.026792
+      },
+      "edge": {
+        "n": 1200,
+        "mean": 4.416893255833333,
+        "std": 0.926084931313013,
+        "min": 3.928358,
+        "p50": 4.195243,
+        "p95": 5.6566610499999985,
+        "p99": 9.20745662,
+        "max": 11.096951
+      },
+      "flow": {
+        "emitted": 1200,
+        "processed": 1200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2579.0,
+        "freq_all_cores_mean_mhz": 1370.0,
+        "freq_min_mhz": 400.0,
+        "freq_max_mhz": 4412.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 150,
+      "age": 0,
+      "queue_max": 20,
+      "offered": 150.00159397648784,
+      "throughput": 149.38021244240107,
+      "e2e": {
+        "n": 1200,
+        "mean": 5.578539595833333,
+        "std": 1.8328689624172927,
+        "min": 4.708599,
+        "p50": 5.1915035,
+        "p95": 8.086736999999989,
+        "p99": 11.531371169999996,
+        "max": 50.968948
+      },
+      "queue": {
+        "n": 1200,
+        "mean": 0.21389869666666664,
+        "std": 0.6532024949422948,
+        "min": 0.035778,
+        "p50": 0.08370849999999999,
+        "p95": 0.3959467499999999,
+        "p99": 3.77217688,
+        "max": 7.806594
+      },
+      "edge": {
+        "n": 1200,
+        "mean": 4.3168463699999995,
+        "std": 0.8196038236207995,
+        "min": 3.913977,
+        "p50": 4.141464,
+        "p95": 4.869850149999997,
+        "p99": 8.99516786,
+        "max": 9.734707
+      },
+      "flow": {
+        "emitted": 1200,
+        "processed": 1200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2602.0,
+        "freq_all_cores_mean_mhz": 1426.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4405.0,
+        "freq_samples": 47
+      }
+    },
+    {
+      "rate": 150,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 150.00125622611694,
+      "throughput": 150.1475010762961,
+      "e2e": {
+        "n": 1200,
+        "mean": 5.918591819166666,
+        "std": 1.3322440807055806,
+        "min": 4.948447,
+        "p50": 5.519229,
+        "p95": 8.7547807,
+        "p99": 11.352478109999996,
+        "max": 18.092895
+      },
+      "queue": {
+        "n": 1200,
+        "mean": 0.25718683833333333,
+        "std": 0.7360187188519478,
+        "min": 0.036853,
+        "p50": 0.100433,
+        "p95": 1.0105964999999981,
+        "p99": 3.494792369999999,
+        "max": 10.518707
+      },
+      "edge": {
+        "n": 1200,
+        "mean": 4.6028487233333335,
+        "std": 0.8585486981535901,
+        "min": 4.158346,
+        "p50": 4.387995500000001,
+        "p95": 5.895407949999999,
+        "p99": 9.21196418,
+        "max": 10.33983
+      },
+      "flow": {
+        "emitted": 1200,
+        "processed": 1200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2164.0,
+        "freq_all_cores_mean_mhz": 1177.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 59
+      }
+    },
+    {
+      "rate": 150,
+      "age": 1500,
+      "queue_max": 200,
+      "offered": 150.00052325036572,
+      "throughput": 150.11206890458598,
+      "e2e": {
+        "n": 1200,
+        "mean": 5.740280585,
+        "std": 1.0659055692080217,
+        "min": 4.777867,
+        "p50": 5.495564,
+        "p95": 7.226649499999999,
+        "p99": 10.72227311,
+        "max": 15.477567
+      },
+      "queue": {
+        "n": 1200,
+        "mean": 0.17888775583333333,
+        "std": 0.5525399073749526,
+        "min": 0.037143,
+        "p50": 0.089489,
+        "p95": 0.17187875,
+        "p99": 2.81656651,
+        "max": 8.126328
+      },
+      "edge": {
+        "n": 1200,
+        "mean": 4.515530296666666,
+        "std": 0.6681883363996666,
+        "min": 4.171092,
+        "p50": 4.373431,
+        "p95": 5.169284749999998,
+        "p99": 8.91499238,
+        "max": 9.70617
+      },
+      "flow": {
+        "emitted": 1200,
+        "processed": 1200,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2162.0,
+        "freq_all_cores_mean_mhz": 1078.0,
+        "freq_min_mhz": 400.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 59
+      }
+    },
+    {
+      "rate": 200,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 199.9998609473949,
+      "throughput": 199.29567396829756,
+      "e2e": {
+        "n": 1500,
+        "mean": 6.505469861333333,
+        "std": 2.880502781779659,
+        "min": 4.620323,
+        "p50": 5.3485035,
+        "p95": 11.6028801,
+        "p99": 18.41981253999999,
+        "max": 43.123798
+      },
+      "queue": {
+        "n": 1500,
+        "mean": 1.117552844,
+        "std": 2.450539518866993,
+        "min": 0.034623,
+        "p50": 0.08624899999999999,
+        "p95": 5.6364027,
+        "p99": 11.743508159999994,
+        "max": 20.295881
+      },
+      "edge": {
+        "n": 1500,
+        "mean": 4.392010059333334,
+        "std": 0.8428393684245272,
+        "min": 3.904564,
+        "p50": 4.1830485,
+        "p95": 5.641750649999999,
+        "p99": 9.06897482,
+        "max": 10.339314
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1500,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2044.0,
+        "freq_all_cores_mean_mhz": 1119.0,
+        "freq_min_mhz": 395.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 63
+      }
+    },
+    {
+      "rate": 200,
+      "age": 1500,
+      "queue_max": 200,
+      "offered": 199.99993497000114,
+      "throughput": 199.26862751814903,
+      "e2e": {
+        "n": 1500,
+        "mean": 7.413305090000001,
+        "std": 3.2689710643542838,
+        "min": 4.652249,
+        "p50": 5.6695025,
+        "p95": 13.960267199999999,
+        "p99": 18.07214228,
+        "max": 42.691777
+      },
+      "queue": {
+        "n": 1500,
+        "mean": 1.8373350826666666,
+        "std": 2.8536552163945434,
+        "min": 0.035886,
+        "p50": 0.1102655,
+        "p95": 7.89277975,
+        "p99": 12.15736252,
+        "max": 15.051218
+      },
+      "edge": {
+        "n": 1500,
+        "mean": 4.514441112666667,
+        "std": 0.9511611571248267,
+        "min": 3.921926,
+        "p50": 4.2331665,
+        "p95": 6.349144549999998,
+        "p99": 9.317514749999999,
+        "max": 10.798679
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1500,
+        "dropped_overflow": 0,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2067.0,
+        "freq_all_cores_mean_mhz": 1234.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 61
+      }
+    },
+    {
+      "rate": 300,
+      "age": 0,
+      "queue_max": 10,
+      "offered": 300.0035113419652,
+      "throughput": 222.07982370260993,
+      "e2e": {
+        "n": 1117,
+        "mean": 36.78160619964189,
+        "std": 2.8255782100770923,
+        "min": 10.671648,
+        "p50": 36.928343,
+        "p95": 38.8936766,
+        "p99": 42.61063663999999,
+        "max": 52.522832
+      },
+      "queue": {
+        "n": 1117,
+        "mean": 31.502067660698298,
+        "std": 2.6343461229728278,
+        "min": 0.108206,
+        "p50": 31.770721,
+        "p95": 33.280363799999996,
+        "p99": 33.50968656,
+        "max": 38.966937
+      },
+      "edge": {
+        "n": 1117,
+        "mean": 4.398220616830797,
+        "std": 0.7732073547743821,
+        "min": 3.924866,
+        "p50": 4.210928,
+        "p95": 5.1491094,
+        "p99": 9.361687719999992,
+        "max": 11.372284
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1117,
+        "dropped_overflow": 383,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2271.0,
+        "freq_all_cores_mean_mhz": 1199.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4407.0,
+        "freq_samples": 41
+      }
+    },
+    {
+      "rate": 300,
+      "age": 0,
+      "queue_max": 15,
+      "offered": 300.0035762467674,
+      "throughput": 226.56749103587603,
+      "e2e": {
+        "n": 1144,
+        "mean": 52.97074474388112,
+        "std": 4.860386374264096,
+        "min": 10.751496,
+        "p50": 53.4883025,
+        "p95": 55.23473595,
+        "p99": 58.708007869999996,
+        "max": 72.612809
+      },
+      "queue": {
+        "n": 1144,
+        "mean": 47.75769481031468,
+        "std": 4.789507149252684,
+        "min": 0.071231,
+        "p50": 48.40231,
+        "p95": 49.929080199999994,
+        "p99": 50.34657342999999,
+        "max": 58.494253
+      },
+      "edge": {
+        "n": 1144,
+        "mean": 4.308601812062937,
+        "std": 0.4447911822081118,
+        "min": 3.898853,
+        "p50": 4.223336,
+        "p95": 4.7185719499999985,
+        "p99": 6.170555339999988,
+        "max": 9.792922
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1144,
+        "dropped_overflow": 356,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2367.0,
+        "freq_all_cores_mean_mhz": 1269.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4401.0,
+        "freq_samples": 41
+      }
+    },
+    {
+      "rate": 300,
+      "age": 0,
+      "queue_max": 20,
+      "offered": 300.00539977697673,
+      "throughput": 209.08525820485093,
+      "e2e": {
+        "n": 1061,
+        "mean": 70.15870227803958,
+        "std": 5.939006263293722,
+        "min": 9.551723,
+        "p50": 70.55099,
+        "p95": 74.060265,
+        "p99": 81.91175160000013,
+        "max": 96.920611
+      },
+      "queue": {
+        "n": 1061,
+        "mean": 64.48142690669181,
+        "std": 5.833811961050532,
+        "min": 0.130464,
+        "p50": 65.095641,
+        "p95": 66.585328,
+        "p99": 72.79928360000007,
+        "max": 82.566869
+      },
+      "edge": {
+        "n": 1061,
+        "mean": 4.6643806965127235,
+        "std": 0.868311636250848,
+        "min": 3.903497,
+        "p50": 4.4649,
+        "p95": 5.966225,
+        "p99": 9.520110800000012,
+        "max": 10.64988
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1061,
+        "dropped_overflow": 439,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2258.0,
+        "freq_all_cores_mean_mhz": 1223.0,
+        "freq_min_mhz": 388.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 41
+      }
+    },
+    {
+      "rate": 300,
+      "age": 0,
+      "queue_max": 200,
+      "offered": 300.0090565108847,
+      "throughput": 230.20758876513392,
+      "e2e": {
+        "n": 1342,
+        "mean": 536.0931737652757,
+        "std": 218.09577101737335,
+        "min": 11.359603,
+        "p50": 668.8921285,
+        "p95": 788.8330747500002,
+        "p99": 837.86853336,
+        "max": 853.684137
+      },
+      "queue": {
+        "n": 1342,
+        "mean": 530.4419809597615,
+        "std": 217.59626676850237,
+        "min": 0.134275,
+        "p50": 663.9141055,
+        "p95": 779.53094505,
+        "p99": 829.48366632,
+        "max": 839.530135
+      },
+      "edge": {
+        "n": 1342,
+        "mean": 4.232425807004471,
+        "std": 0.3372017570141208,
+        "min": 3.776735,
+        "p50": 4.182331,
+        "p95": 4.5610878999999995,
+        "p99": 5.480454889999995,
+        "max": 10.028437
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1342,
+        "dropped_overflow": 158,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2058.0,
+        "freq_all_cores_mean_mhz": 1135.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 57
+      }
+    },
+    {
+      "rate": 300,
+      "age": 1500,
+      "queue_max": 200,
+      "offered": 300.00977499494235,
+      "throughput": 214.63198448475194,
+      "e2e": {
+        "n": 1272,
+        "mean": 557.8968272617924,
+        "std": 220.26320201766202,
+        "min": 14.095513,
+        "p50": 669.522788,
+        "p95": 844.04975145,
+        "p99": 901.74204114,
+        "max": 947.225563
+      },
+      "queue": {
+        "n": 1272,
+        "mean": 551.7595754536163,
+        "std": 219.44358527629768,
+        "min": 0.103954,
+        "p50": 664.2872645,
+        "p95": 835.22908065,
+        "p99": 893.76021157,
+        "max": 905.86627
+      },
+      "edge": {
+        "n": 1272,
+        "mean": 4.523961770440251,
+        "std": 0.7679749499953065,
+        "min": 3.909414,
+        "p50": 4.3454999999999995,
+        "p95": 5.497409800000002,
+        "p99": 8.926762379999998,
+        "max": 12.604503
+      },
+      "flow": {
+        "emitted": 1500,
+        "processed": 1272,
+        "dropped_overflow": 228,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "cpu": {
+        "governor": "powersave",
+        "energy_performance_preference": "balance_performance",
+        "cpuinfo_max_khz": "4400000",
+        "freq_busiest_core_mean_mhz": 2018.0,
+        "freq_all_cores_mean_mhz": 1117.0,
+        "freq_min_mhz": 399.0,
+        "freq_max_mhz": 4400.0,
+        "freq_samples": 57
+      }
+    }
+  ],
+  "e2_capacity_pred_per_s": 231.99332501149496,
+  "e2_service_time_vs_cpu_freq": {
+    "n_runs": 11,
+    "pearson_r": -0.46168877555639054,
+    "freq_mhz_range": [
+      1500.0,
+      2776.0
+    ],
+    "service_ms_range": [
+      4.232425807004471,
+      8.922812365
+    ]
+  },
+  "e3": {
+    "reps": [
+      {
+        "rep": "e3_step_0",
+        "onset_seq": 131,
+        "degraded_parts": 12,
+        "degraded_s": 1.256483554840088,
+        "stopped_parts": 30,
+        "stopped_s": 3.0556552410125732,
+        "cusum_parts": 6,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.06520732,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 14,
+        "recovered_s": 2.2569029331207275,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_1",
+        "onset_seq": 131,
+        "degraded_parts": 20,
+        "degraded_s": 2.053840160369873,
+        "stopped_parts": 45,
+        "stopped_s": 4.55278205871582,
+        "cusum_parts": 17,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.167464697,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 15,
+        "recovered_s": 2.262671709060669,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_2",
+        "onset_seq": 131,
+        "degraded_parts": 26,
+        "degraded_s": 2.650984048843384,
+        "stopped_parts": 47,
+        "stopped_s": 4.750957489013672,
+        "cusum_parts": 13,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.064836641,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 15,
+        "recovered_s": 2.2622876167297363,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_3",
+        "onset_seq": 131,
+        "degraded_parts": 15,
+        "degraded_s": 1.5463824272155762,
+        "stopped_parts": 38,
+        "stopped_s": 3.843332529067993,
+        "cusum_parts": 6,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.064786652,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 14,
+        "recovered_s": 2.245363235473633,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_4",
+        "onset_seq": 131,
+        "degraded_parts": 15,
+        "degraded_s": 1.5514285564422607,
+        "stopped_parts": 24,
+        "stopped_s": 2.455618143081665,
+        "cusum_parts": 6,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.115403409,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 13,
+        "recovered_s": 3.242230176925659,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_5",
+        "onset_seq": 131,
+        "degraded_parts": 16,
+        "degraded_s": 1.644355297088623,
+        "stopped_parts": 32,
+        "stopped_s": 3.2397468090057373,
+        "cusum_parts": 14,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.06528688,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 15,
+        "recovered_s": 2.2599782943725586,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_6",
+        "onset_seq": 131,
+        "degraded_parts": 23,
+        "degraded_s": 2.3590714931488037,
+        "stopped_parts": 46,
+        "stopped_s": 4.658634424209595,
+        "cusum_parts": 6,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.066511066,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 14,
+        "recovered_s": 2.259099245071411,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      },
+      {
+        "rep": "e3_step_7",
+        "onset_seq": 131,
+        "degraded_parts": 21,
+        "degraded_s": 2.145948886871338,
+        "stopped_parts": 40,
+        "stopped_s": 4.042277812957764,
+        "cusum_parts": 11,
+        "cusum_false_alarms_before_onset": 0,
+        "halt_gap_s": 3.064733372,
+        "parts_after_stop_decision": 2,
+        "defective_parts_before_halt": 13,
+        "recovered_s": 2.251882553100586,
+        "log_violations": [],
+        "label_matches_truth": 1.0
+      }
+    ],
+    "observed": {
+      "degraded_parts": {
+        "n": 8,
+        "mean": 18.5,
+        "std": 4.750939756661683,
+        "min": 12.0,
+        "p50": 18.0,
+        "p95": 24.95,
+        "p99": 25.79,
+        "max": 26.0
+      },
+      "stopped_parts": {
+        "n": 8,
+        "mean": 37.75,
+        "std": 8.396427811873332,
+        "min": 24.0,
+        "p50": 39.0,
+        "p95": 46.65,
+        "p99": 46.93,
+        "max": 47.0
+      },
+      "cusum_parts": {
+        "n": 8,
+        "mean": 9.875,
+        "std": 4.454131308603925,
+        "min": 6.0,
+        "p50": 8.5,
+        "p95": 15.95,
+        "p99": 16.79,
+        "max": 17.0
+      },
+      "degraded_s": {
+        "n": 8,
+        "mean": 1.9010618031024933,
+        "std": 0.47582820673793824,
+        "min": 1.256483554840088,
+        "p50": 1.849097728729248,
+        "p95": 2.5488146543502808,
+        "p99": 2.630550169944763,
+        "max": 2.650984048843384
+      },
+      "stopped_s": {
+        "n": 8,
+        "mean": 3.8248755633831024,
+        "std": 0.8399978980614743,
+        "min": 2.455618143081665,
+        "p50": 3.9428051710128784,
+        "p95": 4.7186444163322445,
+        "p99": 4.744494874477386,
+        "max": 4.750957489013672
+      },
+      "parts_after_stop_decision": {
+        "n": 8,
+        "mean": 2.0,
+        "std": 0.0,
+        "min": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0,
+        "max": 2.0
+      },
+      "defective_parts_before_halt": {
+        "n": 8,
+        "mean": 14.125,
+        "std": 0.8345229603962802,
+        "min": 13.0,
+        "p50": 14.0,
+        "p95": 15.0,
+        "p99": 15.0,
+        "max": 15.0
+      },
+      "recovered_s": {
+        "n": 8,
+        "mean": 2.3800519704818726,
+        "std": 0.3484207674276629,
+        "min": 2.245363235473633,
+        "p50": 2.259538769721985,
+        "p95": 2.8993847131729122,
+        "p99": 3.1736610841751096,
+        "max": 3.242230176925659
+      }
+    },
+    "monte_carlo": {
+      "degraded": {
+        "n": 2000,
+        "mean": 15.004,
+        "std": 5.164525163079374,
+        "min": 3.0,
+        "p50": 14.0,
+        "p95": 25.0,
+        "p99": 29.0,
+        "max": 37.0
+      },
+      "stopped": {
+        "n": 2000,
+        "mean": 33.4555,
+        "std": 7.51806360642121,
+        "min": 13.0,
+        "p50": 33.0,
+        "p95": 46.0,
+        "p99": 53.0,
+        "max": 92.0
+      },
+      "cusum": {
+        "n": 2000,
+        "mean": 8.2715,
+        "std": 4.437187404880824,
+        "min": 3.0,
+        "p50": 7.0,
+        "p95": 17.0,
+        "p99": 22.0,
+        "max": 32.0
+      }
+    },
+    "analytic_expectation_parts": {
+      "degraded": 14.5,
+      "stopped": 32.0
+    }
+  },
+  "false_alarm_mc": {
+    "old_thresholds_5_20": {
+      "parts": 1000000,
+      "degraded_transitions": 3135,
+      "stopped_transitions": 0,
+      "false_alarms_per_1000_parts": 3.1350000000000002
+    },
+    "new_thresholds_10_25": {
+      "parts": 1000000,
+      "degraded_transitions": 43,
+      "stopped_transitions": 0,
+      "false_alarms_per_1000_parts": 0.043000000000000003
+    }
+  },
+  "e4": [
+    {
+      "rep": "e4_crash_0_age1500_linestop",
+      "mode": "crash",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 1,
+      "emitted_after_offline_decision": 1,
+      "detect_s": 0.021892786026000977,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.530904054641724,
+      "restart_cmd_to_init_s": 3.552546977996826,
+      "init_to_running_s": 4.4267897605896,
+      "flow": {
+        "emitted": 106,
+        "processed": 105,
+        "dropped_overflow": 0,
+        "dropped_stale": 1,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 41.643643,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_crash_10_age0_beltruns",
+      "mode": "crash",
+      "stale_policy": "off",
+      "offline_stops_line": false,
+      "emitted_while_edge_down": 60,
+      "emitted_after_offline_decision": 60,
+      "detect_s": 0.02189922332763672,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.545428276062012,
+      "restart_cmd_to_init_s": 3.5671160221099854,
+      "init_to_running_s": 1.0756316184997559,
+      "flow": {
+        "emitted": 169,
+        "processed": 107,
+        "dropped_overflow": 62,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 15575.177867,
+      "n_processed_late": 9
+    },
+    {
+      "rep": "e4_crash_11_age0_beltruns",
+      "mode": "crash",
+      "stale_policy": "off",
+      "offline_stops_line": false,
+      "emitted_while_edge_down": 60,
+      "emitted_after_offline_decision": 60,
+      "detect_s": 0.026097774505615234,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.543426990509033,
+      "restart_cmd_to_init_s": 3.56929087638855,
+      "init_to_running_s": 1.1025431156158447,
+      "flow": {
+        "emitted": 168,
+        "processed": 106,
+        "dropped_overflow": 62,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 15525.38799,
+      "n_processed_late": 9
+    },
+    {
+      "rep": "e4_crash_12_age0_beltruns",
+      "mode": "crash",
+      "stale_policy": "off",
+      "offline_stops_line": false,
+      "emitted_while_edge_down": 60,
+      "emitted_after_offline_decision": 59,
+      "detect_s": 0.0250244140625,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.534793853759766,
+      "restart_cmd_to_init_s": 3.559573173522949,
+      "init_to_running_s": 1.0748252868652344,
+      "flow": {
+        "emitted": 169,
+        "processed": 107,
+        "dropped_overflow": 62,
+        "dropped_stale": 0,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 15572.399065,
+      "n_processed_late": 9
+    },
+    {
+      "rep": "e4_crash_1_age1500_linestop",
+      "mode": "crash",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 2,
+      "emitted_after_offline_decision": 2,
+      "detect_s": 0.02634596824645996,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.519751071929932,
+      "restart_cmd_to_init_s": 3.54581356048584,
+      "init_to_running_s": 4.4704508781433105,
+      "flow": {
+        "emitted": 107,
+        "processed": 105,
+        "dropped_overflow": 0,
+        "dropped_stale": 2,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 29.155522,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_crash_2_age1500_linestop",
+      "mode": "crash",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 1,
+      "emitted_after_offline_decision": 1,
+      "detect_s": 0.023436784744262695,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.523940086364746,
+      "restart_cmd_to_init_s": 3.547079086303711,
+      "init_to_running_s": 4.468948841094971,
+      "flow": {
+        "emitted": 106,
+        "processed": 105,
+        "dropped_overflow": 0,
+        "dropped_stale": 1,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 36.238879,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_crash_7_age1500_beltruns",
+      "mode": "crash",
+      "stale_policy": "on",
+      "offline_stops_line": false,
+      "emitted_while_edge_down": 60,
+      "emitted_after_offline_decision": 59,
+      "detect_s": 0.024991512298583984,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.515918254852295,
+      "restart_cmd_to_init_s": 3.540693521499634,
+      "init_to_running_s": 2.8869707584381104,
+      "flow": {
+        "emitted": 174,
+        "processed": 103,
+        "dropped_overflow": 0,
+        "dropped_stale": 71,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 1367.881108,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_crash_8_age1500_beltruns",
+      "mode": "crash",
+      "stale_policy": "on",
+      "offline_stops_line": false,
+      "emitted_while_edge_down": 60,
+      "emitted_after_offline_decision": 60,
+      "detect_s": 0.02269577980041504,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.541702032089233,
+      "restart_cmd_to_init_s": 3.5641417503356934,
+      "init_to_running_s": 2.8711600303649902,
+      "flow": {
+        "emitted": 174,
+        "processed": 103,
+        "dropped_overflow": 0,
+        "dropped_stale": 71,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 1356.765329,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_crash_9_age1500_beltruns",
+      "mode": "crash",
+      "stale_policy": "on",
+      "offline_stops_line": false,
+      "emitted_while_edge_down": 60,
+      "emitted_after_offline_decision": 60,
+      "detect_s": 0.022825956344604492,
+      "mechanism": "edge LWT/offline message",
+      "offline_to_init_s": 15.525360822677612,
+      "restart_cmd_to_init_s": 3.5480539798736572,
+      "init_to_running_s": 2.8870744705200195,
+      "flow": {
+        "emitted": 174,
+        "processed": 102,
+        "dropped_overflow": 63,
+        "dropped_stale": 8,
+        "other_error": 0,
+        "unaccounted": 1
+      },
+      "max_e2e_ms_after_restart": 1360.979828,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_freeze_3_age1500_linestop",
+      "mode": "freeze",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 19,
+      "emitted_after_offline_decision": 1,
+      "detect_s": 3.5785486698150635,
+      "mechanism": "edge heartbeat missing > 4s",
+      "offline_to_init_s": 12.020250082015991,
+      "restart_cmd_to_init_s": 3.574962854385376,
+      "init_to_running_s": 4.454524993896484,
+      "flow": {
+        "emitted": 124,
+        "processed": 104,
+        "dropped_overflow": 0,
+        "dropped_stale": 19,
+        "other_error": 0,
+        "unaccounted": 1
+      },
+      "max_e2e_ms_after_restart": 48.280705,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_freeze_4_age1500_linestop",
+      "mode": "freeze",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 19,
+      "emitted_after_offline_decision": 1,
+      "detect_s": 3.5756986141204834,
+      "mechanism": "edge heartbeat missing > 4s",
+      "offline_to_init_s": 12.049893140792847,
+      "restart_cmd_to_init_s": 3.603386640548706,
+      "init_to_running_s": 4.4656195640563965,
+      "flow": {
+        "emitted": 123,
+        "processed": 104,
+        "dropped_overflow": 0,
+        "dropped_stale": 19,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 55.644369,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_freeze_5_age1500_linestop",
+      "mode": "freeze",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 19,
+      "emitted_after_offline_decision": 1,
+      "detect_s": 3.5694613456726074,
+      "mechanism": "edge heartbeat missing > 4s",
+      "offline_to_init_s": 12.075204610824585,
+      "restart_cmd_to_init_s": 3.6222822666168213,
+      "init_to_running_s": 4.454309940338135,
+      "flow": {
+        "emitted": 123,
+        "processed": 104,
+        "dropped_overflow": 0,
+        "dropped_stale": 19,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 35.016635,
+      "n_processed_late": 0
+    },
+    {
+      "rep": "e4_freeze_6_age1500_linestop",
+      "mode": "freeze",
+      "stale_policy": "on",
+      "offline_stops_line": true,
+      "emitted_while_edge_down": 19,
+      "emitted_after_offline_decision": 1,
+      "detect_s": 3.578080177307129,
+      "mechanism": "edge heartbeat missing > 4s",
+      "offline_to_init_s": 12.048945903778076,
+      "restart_cmd_to_init_s": 3.6042282581329346,
+      "init_to_running_s": 4.4310667514801025,
+      "flow": {
+        "emitted": 123,
+        "processed": 104,
+        "dropped_overflow": 0,
+        "dropped_stale": 19,
+        "other_error": 0,
+        "unaccounted": 0
+      },
+      "max_e2e_ms_after_restart": 39.595084,
+      "n_processed_late": 0
+    }
+  ],
+  "e4_groups": {
+    "crash|belt_stops_on_offline=False|stale_rule=off": {
+      "n": 3,
+      "detect_s": {
+        "n": 3,
+        "mean": 0.024340470631917317,
+        "std": 0.002181236337654428,
+        "min": 0.02189922332763672,
+        "p50": 0.0250244140625,
+        "p95": 0.02599043846130371,
+        "p99": 0.02607630729675293,
+        "max": 0.026097774505615234
+      },
+      "emitted_while_edge_down": {
+        "n": 3,
+        "mean": 60.0,
+        "std": 0.0,
+        "min": 60.0,
+        "p50": 60.0,
+        "p95": 60.0,
+        "p99": 60.0,
+        "max": 60.0
+      },
+      "emitted_after_offline_decision": {
+        "n": 3,
+        "mean": 59.666666666666664,
+        "std": 0.5773502691896258,
+        "min": 59.0,
+        "p50": 60.0,
+        "p95": 60.0,
+        "p99": 60.0,
+        "max": 60.0
+      },
+      "n_processed_late_gt_1500ms": {
+        "n": 3,
+        "mean": 9.0,
+        "std": 0.0,
+        "min": 9.0,
+        "p50": 9.0,
+        "p95": 9.0,
+        "p99": 9.0,
+        "max": 9.0
+      },
+      "max_e2e_ms_after_restart": {
+        "n": 3,
+        "mean": 15557.654974,
+        "std": 27.978547629943495,
+        "min": 15525.38799,
+        "p50": 15572.399065,
+        "p95": 15574.899986800001,
+        "p99": 15575.12229096,
+        "max": 15575.177867
+      },
+      "init_to_running_s": {
+        "n": 3,
+        "mean": 1.084333340326945,
+        "std": 0.015775280654567615,
+        "min": 1.0748252868652344,
+        "p50": 1.0756316184997559,
+        "p95": 1.0998519659042358,
+        "p99": 1.102004885673523,
+        "max": 1.1025431156158447
+      },
+      "restart_cmd_to_init_s": {
+        "n": 3,
+        "mean": 3.565326690673828,
+        "std": 0.005099972302605262,
+        "min": 3.559573173522949,
+        "p50": 3.5671160221099854,
+        "p95": 3.5690733909606935,
+        "p99": 3.5692473793029786,
+        "max": 3.56929087638855
+      }
+    },
+    "crash|belt_stops_on_offline=False|stale_rule=on": {
+      "n": 3,
+      "detect_s": {
+        "n": 3,
+        "mean": 0.02350441614786784,
+        "std": 0.0012895067678265054,
+        "min": 0.02269577980041504,
+        "p50": 0.022825956344604492,
+        "p95": 0.024774956703186034,
+        "p99": 0.024948201179504394,
+        "max": 0.024991512298583984
+      },
+      "emitted_while_edge_down": {
+        "n": 3,
+        "mean": 60.0,
+        "std": 0.0,
+        "min": 60.0,
+        "p50": 60.0,
+        "p95": 60.0,
+        "p99": 60.0,
+        "max": 60.0
+      },
+      "emitted_after_offline_decision": {
+        "n": 3,
+        "mean": 59.666666666666664,
+        "std": 0.5773502691896258,
+        "min": 59.0,
+        "p50": 60.0,
+        "p95": 60.0,
+        "p99": 60.0,
+        "max": 60.0
+      },
+      "n_processed_late_gt_1500ms": {
+        "n": 3,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "max_e2e_ms_after_restart": {
+        "n": 3,
+        "mean": 1361.8754216666669,
+        "std": 5.611746760683365,
+        "min": 1356.765329,
+        "p50": 1360.979828,
+        "p95": 1367.19098,
+        "p99": 1367.7430824,
+        "max": 1367.881108
+      },
+      "init_to_running_s": {
+        "n": 3,
+        "mean": 2.88173508644104,
+        "std": 0.009158414017049126,
+        "min": 2.8711600303649902,
+        "p50": 2.8869707584381104,
+        "p95": 2.8870640993118286,
+        "p99": 2.8870723962783815,
+        "max": 2.8870744705200195
+      },
+      "restart_cmd_to_init_s": {
+        "n": 3,
+        "mean": 3.5509630839029946,
+        "std": 0.011991748145169867,
+        "min": 3.540693521499634,
+        "p50": 3.5480539798736572,
+        "p95": 3.56253297328949,
+        "p99": 3.563819994926453,
+        "max": 3.5641417503356934
+      }
+    },
+    "crash|belt_stops_on_offline=True|stale_rule=on": {
+      "n": 3,
+      "detect_s": {
+        "n": 3,
+        "mean": 0.02389184633890788,
+        "std": 0.002261198523647087,
+        "min": 0.021892786026000977,
+        "p50": 0.023436784744262695,
+        "p95": 0.026055049896240235,
+        "p99": 0.026287784576416017,
+        "max": 0.02634596824645996
+      },
+      "emitted_while_edge_down": {
+        "n": 3,
+        "mean": 1.3333333333333333,
+        "std": 0.5773502691896257,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.9,
+        "p99": 1.98,
+        "max": 2.0
+      },
+      "emitted_after_offline_decision": {
+        "n": 3,
+        "mean": 1.3333333333333333,
+        "std": 0.5773502691896257,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.9,
+        "p99": 1.98,
+        "max": 2.0
+      },
+      "n_processed_late_gt_1500ms": {
+        "n": 3,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "max_e2e_ms_after_restart": {
+        "n": 3,
+        "mean": 35.679348,
+        "std": 6.262834640371002,
+        "min": 29.155522,
+        "p50": 36.238879,
+        "p95": 41.103166599999994,
+        "p99": 41.53554772,
+        "max": 41.643643
+      },
+      "init_to_running_s": {
+        "n": 3,
+        "mean": 4.45539649327596,
+        "std": 0.0247855380225106,
+        "min": 4.4267897605896,
+        "p50": 4.468948841094971,
+        "p95": 4.470300674438477,
+        "p99": 4.470420837402344,
+        "max": 4.4704508781433105
+      },
+      "restart_cmd_to_init_s": {
+        "n": 3,
+        "mean": 3.5484798749287925,
+        "std": 0.0035786009030670586,
+        "min": 3.54581356048584,
+        "p50": 3.547079086303711,
+        "p95": 3.5520001888275146,
+        "p99": 3.552437620162964,
+        "max": 3.552546977996826
+      }
+    },
+    "freeze|belt_stops_on_offline=True|stale_rule=on": {
+      "n": 4,
+      "detect_s": {
+        "n": 4,
+        "mean": 3.575447201728821,
+        "std": 0.004181122082341717,
+        "min": 3.5694613456726074,
+        "p50": 3.576889395713806,
+        "p95": 3.5784783959388733,
+        "p99": 3.5785346150398256,
+        "max": 3.5785486698150635
+      },
+      "emitted_while_edge_down": {
+        "n": 4,
+        "mean": 19.0,
+        "std": 0.0,
+        "min": 19.0,
+        "p50": 19.0,
+        "p95": 19.0,
+        "p99": 19.0,
+        "max": 19.0
+      },
+      "emitted_after_offline_decision": {
+        "n": 4,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "n_processed_late_gt_1500ms": {
+        "n": 4,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "max_e2e_ms_after_restart": {
+        "n": 4,
+        "mean": 44.63419825,
+        "std": 9.172623519914294,
+        "min": 35.016635,
+        "p50": 43.9378945,
+        "p95": 54.53981939999999,
+        "p99": 55.42345907999999,
+        "max": 55.644369
+      },
+      "init_to_running_s": {
+        "n": 4,
+        "mean": 4.4513803124427795,
+        "std": 0.014535803917119117,
+        "min": 4.4310667514801025,
+        "p50": 4.45441746711731,
+        "p95": 4.463955378532409,
+        "p99": 4.465286726951599,
+        "max": 4.4656195640563965
+      },
+      "restart_cmd_to_init_s": {
+        "n": 4,
+        "mean": 3.6012150049209595,
+        "std": 0.01955164630173156,
+        "min": 3.574962854385376,
+        "p50": 3.6038074493408203,
+        "p95": 3.6195741653442384,
+        "p99": 3.6217406463623045,
+        "max": 3.6222822666168213
+      }
+    }
+  },
+  "e5": [
+    {
+      "variant": "graceful_failsafe_stale",
+      "rep": 0,
+      "docker": "stop",
+      "outage_s": 6.126567840576172,
+      "emitted": 335,
+      "processed": 280,
+      "errors_stale_or_overflow": 55,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.0236971378326416,
+      "offline_reason": "edge LWT/offline message",
+      "offline_duration_s": 7.007761240005493,
+      "max_e2e_ms": 7020.594971,
+      "p50_e2e_ms": 11.2995435,
+      "n_late_gt_1s": 6,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "graceful_failsafe_stale",
+      "rep": 1,
+      "docker": "stop",
+      "outage_s": 6.1531760692596436,
+      "emitted": 335,
+      "processed": 279,
+      "errors_stale_or_overflow": 56,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.02599954605102539,
+      "offline_reason": "edge LWT/offline message",
+      "offline_duration_s": 7.008864641189575,
+      "max_e2e_ms": 1448.982869,
+      "p50_e2e_ms": 10.95971,
+      "n_late_gt_1s": 5,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "graceful_failsafe_stale",
+      "rep": 2,
+      "docker": "stop",
+      "outage_s": 6.1321399211883545,
+      "emitted": 335,
+      "processed": 280,
+      "errors_stale_or_overflow": 55,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.03251934051513672,
+      "offline_reason": "edge LWT/offline message",
+      "offline_duration_s": 7.009124040603638,
+      "max_e2e_ms": 7022.233334,
+      "p50_e2e_ms": 11.5886675,
+      "n_late_gt_1s": 6,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "graceful_naive",
+      "rep": 0,
+      "docker": "stop",
+      "outage_s": 6.136658668518066,
+      "emitted": 334,
+      "processed": 279,
+      "errors_stale_or_overflow": 55,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.030131816864013672,
+      "offline_reason": "edge LWT/offline message",
+      "offline_duration_s": 7.0081071853637695,
+      "max_e2e_ms": 7040.349352,
+      "p50_e2e_ms": 11.449368,
+      "n_late_gt_1s": 6,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "graceful_naive",
+      "rep": 1,
+      "docker": "stop",
+      "outage_s": 6.148423910140991,
+      "emitted": 334,
+      "processed": 280,
+      "errors_stale_or_overflow": 54,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.028726577758789062,
+      "offline_reason": "edge LWT/offline message",
+      "offline_duration_s": 7.006804704666138,
+      "max_e2e_ms": 6977.603993,
+      "p50_e2e_ms": 11.5038305,
+      "n_late_gt_1s": 7,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "graceful_naive",
+      "rep": 2,
+      "docker": "stop",
+      "outage_s": 6.147029161453247,
+      "emitted": 335,
+      "processed": 281,
+      "errors_stale_or_overflow": 54,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.02223682403564453,
+      "offline_reason": "edge LWT/offline message",
+      "offline_duration_s": 7.0088725090026855,
+      "max_e2e_ms": 7018.078587,
+      "p50_e2e_ms": 11.376385,
+      "n_late_gt_1s": 7,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "hard_failsafe_stale",
+      "rep": 0,
+      "docker": "kill",
+      "outage_s": 6.151454925537109,
+      "emitted": 336,
+      "processed": 281,
+      "errors_stale_or_overflow": 55,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.0376276969909668,
+      "offline_reason": "broker link lost",
+      "offline_duration_s": 7.008889198303223,
+      "max_e2e_ms": 7027.862673,
+      "p50_e2e_ms": 11.831078,
+      "n_late_gt_1s": 6,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "hard_failsafe_stale",
+      "rep": 1,
+      "docker": "kill",
+      "outage_s": 6.130645036697388,
+      "emitted": 335,
+      "processed": 280,
+      "errors_stale_or_overflow": 55,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.028971433639526367,
+      "offline_reason": "broker link lost",
+      "offline_duration_s": 7.009251117706299,
+      "max_e2e_ms": 1432.792246,
+      "p50_e2e_ms": 11.156987,
+      "n_late_gt_1s": 5,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "hard_failsafe_stale",
+      "rep": 2,
+      "docker": "kill",
+      "outage_s": 6.154508590698242,
+      "emitted": 335,
+      "processed": 279,
+      "errors_stale_or_overflow": 56,
+      "lost_unaccounted": 0,
+      "offline_after_s": 0.022455215454101562,
+      "offline_reason": "broker link lost",
+      "offline_duration_s": 7.007803440093994,
+      "max_e2e_ms": 1423.734675,
+      "p50_e2e_ms": 11.106282,
+      "n_late_gt_1s": 5,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "hard_naive",
+      "rep": 0,
+      "docker": "kill",
+      "outage_s": 6.133731842041016,
+      "emitted": 335,
+      "processed": 281,
+      "errors_stale_or_overflow": 54,
+      "lost_unaccounted": 0,
+      "offline_after_s": 3.5286383628845215,
+      "offline_reason": "edge heartbeat missing > 4s",
+      "offline_duration_s": 3.5077030658721924,
+      "max_e2e_ms": 7023.64824,
+      "p50_e2e_ms": 11.235562,
+      "n_late_gt_1s": 7,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "hard_naive",
+      "rep": 1,
+      "docker": "kill",
+      "outage_s": 6.1326470375061035,
+      "emitted": 335,
+      "processed": 281,
+      "errors_stale_or_overflow": 54,
+      "lost_unaccounted": 0,
+      "offline_after_s": 3.530463218688965,
+      "offline_reason": "edge heartbeat missing > 4s",
+      "offline_duration_s": 3.509751081466675,
+      "max_e2e_ms": 7023.898969,
+      "p50_e2e_ms": 11.3051,
+      "n_late_gt_1s": 7,
+      "log_violations": [],
+      "link_losses": 1
+    },
+    {
+      "variant": "hard_naive",
+      "rep": 2,
+      "docker": "kill",
+      "outage_s": 6.175423622131348,
+      "emitted": 335,
+      "processed": 280,
+      "errors_stale_or_overflow": 55,
+      "lost_unaccounted": 0,
+      "offline_after_s": 3.5355899333953857,
+      "offline_reason": "edge heartbeat missing > 4s",
+      "offline_duration_s": 3.507920026779175,
+      "max_e2e_ms": 7035.009845,
+      "p50_e2e_ms": 10.9727955,
+      "n_late_gt_1s": 6,
+      "log_violations": [],
+      "link_losses": 1
+    }
+  ],
+  "e5_groups": {
+    "graceful_failsafe_stale": {
+      "n": 3,
+      "offline_after_s": {
+        "n": 3,
+        "mean": 0.027405341466267902,
+        "std": 0.004576025634204168,
+        "min": 0.0236971378326416,
+        "p50": 0.02599954605102539,
+        "p95": 0.031867361068725585,
+        "p99": 0.03238894462585449,
+        "max": 0.03251934051513672
+      },
+      "reasons": {
+        "edge LWT/offline message": 3
+      },
+      "lost_unaccounted_per_run": [
+        0,
+        0,
+        0
+      ],
+      "max_e2e_ms": {
+        "n": 3,
+        "mean": 5163.9370579999995,
+        "std": 3217.244805860259,
+        "min": 1448.982869,
+        "p50": 7020.594971,
+        "p95": 7022.069497699999,
+        "p99": 7022.20056674,
+        "max": 7022.233334
+      },
+      "n_late_gt_1s": {
+        "n": 3,
+        "mean": 5.666666666666667,
+        "std": 0.5773502691896258,
+        "min": 5.0,
+        "p50": 6.0,
+        "p95": 6.0,
+        "p99": 6.0,
+        "max": 6.0
+      },
+      "errors_stale_or_overflow": {
+        "n": 3,
+        "mean": 55.333333333333336,
+        "std": 0.5773502691896258,
+        "min": 55.0,
+        "p50": 55.0,
+        "p95": 55.9,
+        "p99": 55.98,
+        "max": 56.0
+      }
+    },
+    "graceful_naive": {
+      "n": 3,
+      "offline_after_s": {
+        "n": 3,
+        "mean": 0.027031739552815754,
+        "std": 0.0042115419205227145,
+        "min": 0.02223682403564453,
+        "p50": 0.028726577758789062,
+        "p95": 0.029991292953491212,
+        "p99": 0.03010371208190918,
+        "max": 0.030131816864013672
+      },
+      "reasons": {
+        "edge LWT/offline message": 3
+      },
+      "lost_unaccounted_per_run": [
+        0,
+        0,
+        0
+      ],
+      "max_e2e_ms": {
+        "n": 3,
+        "mean": 7012.010643999999,
+        "std": 31.809746434043948,
+        "min": 6977.603993,
+        "p50": 7018.078587,
+        "p95": 7038.1222755,
+        "p99": 7039.9039367000005,
+        "max": 7040.349352
+      },
+      "n_late_gt_1s": {
+        "n": 3,
+        "mean": 6.666666666666667,
+        "std": 0.5773502691896258,
+        "min": 6.0,
+        "p50": 7.0,
+        "p95": 7.0,
+        "p99": 7.0,
+        "max": 7.0
+      },
+      "errors_stale_or_overflow": {
+        "n": 3,
+        "mean": 54.333333333333336,
+        "std": 0.5773502691896258,
+        "min": 54.0,
+        "p50": 54.0,
+        "p95": 54.9,
+        "p99": 54.98,
+        "max": 55.0
+      }
+    },
+    "hard_failsafe_stale": {
+      "n": 3,
+      "offline_after_s": {
+        "n": 3,
+        "mean": 0.029684782028198242,
+        "std": 0.007611353259397745,
+        "min": 0.022455215454101562,
+        "p50": 0.028971433639526367,
+        "p95": 0.03676207065582275,
+        "p99": 0.037454571723937985,
+        "max": 0.0376276969909668
+      },
+      "reasons": {
+        "broker link lost": 3
+      },
+      "lost_unaccounted_per_run": [
+        0,
+        0,
+        0
+      ],
+      "max_e2e_ms": {
+        "n": 3,
+        "mean": 3294.7965313333334,
+        "std": 3232.933284718638,
+        "min": 1423.734675,
+        "p50": 1432.792246,
+        "p95": 6468.355630299999,
+        "p99": 6915.961264459999,
+        "max": 7027.862673
+      },
+      "n_late_gt_1s": {
+        "n": 3,
+        "mean": 5.333333333333333,
+        "std": 0.5773502691896258,
+        "min": 5.0,
+        "p50": 5.0,
+        "p95": 5.9,
+        "p99": 5.98,
+        "max": 6.0
+      },
+      "errors_stale_or_overflow": {
+        "n": 3,
+        "mean": 55.333333333333336,
+        "std": 0.5773502691896258,
+        "min": 55.0,
+        "p50": 55.0,
+        "p95": 55.9,
+        "p99": 55.98,
+        "max": 56.0
+      }
+    },
+    "hard_naive": {
+      "n": 3,
+      "offline_after_s": {
+        "n": 3,
+        "mean": 3.5315638383229575,
+        "std": 0.0036041095746282116,
+        "min": 3.5286383628845215,
+        "p50": 3.530463218688965,
+        "p95": 3.5350772619247435,
+        "p99": 3.535487399101257,
+        "max": 3.5355899333953857
+      },
+      "reasons": {
+        "edge heartbeat missing > 4s": 3
+      },
+      "lost_unaccounted_per_run": [
+        0,
+        0,
+        0
+      ],
+      "max_e2e_ms": {
+        "n": 3,
+        "mean": 7027.519018,
+        "std": 6.48845768390322,
+        "min": 7023.64824,
+        "p50": 7023.898969,
+        "p95": 7033.898757399999,
+        "p99": 7034.787627479999,
+        "max": 7035.009845
+      },
+      "n_late_gt_1s": {
+        "n": 3,
+        "mean": 6.666666666666667,
+        "std": 0.5773502691896258,
+        "min": 6.0,
+        "p50": 7.0,
+        "p95": 7.0,
+        "p99": 7.0,
+        "max": 7.0
+      },
+      "errors_stale_or_overflow": {
+        "n": 3,
+        "mean": 54.333333333333336,
+        "std": 0.5773502691896258,
+        "min": 54.0,
+        "p50": 54.0,
+        "p95": 54.9,
+        "p99": 54.98,
+        "max": 55.0
+      }
+    }
+  },
+  "e6": [
+    {
+      "gain": 1.0,
+      "n": 200,
+      "fn_rate": 0.01,
+      "fp_rate": 0.0,
+      "n_nok": 100,
+      "n_ok": 100,
+      "uncertain_frac": 0.07,
+      "mean_p_nok_on_ok_parts": 0.014295600000000002,
+      "mean_p_nok_on_nok_parts": 0.9929612
+    },
+    {
+      "gain": 0.5,
+      "n": 200,
+      "fn_rate": 0.22857142857142856,
+      "fp_rate": 0.021052631578947368,
+      "n_nok": 105,
+      "n_ok": 95,
+      "uncertain_frac": 0.635,
+      "mean_p_nok_on_ok_parts": 0.17017294736842103,
+      "mean_p_nok_on_nok_parts": 0.743783238095238
+    },
+    {
+      "gain": 0.3,
+      "n": 200,
+      "fn_rate": 0.9519230769230769,
+      "fp_rate": 0.0,
+      "n_nok": 104,
+      "n_ok": 96,
+      "uncertain_frac": 0.995,
+      "mean_p_nok_on_ok_parts": 0.06817593749999999,
+      "mean_p_nok_on_nok_parts": 0.13533528846153847
+    },
+    {
+      "gain": 0.2,
+      "n": 200,
+      "fn_rate": 1.0,
+      "fp_rate": 0.0,
+      "n_nok": 93,
+      "n_ok": 107,
+      "uncertain_frac": 1.0,
+      "mean_p_nok_on_ok_parts": 0.034299345794392526,
+      "mean_p_nok_on_nok_parts": 0.040531827956989244
+    },
+    {
+      "gain": 0.15,
+      "n": 200,
+      "fn_rate": 1.0,
+      "fp_rate": 0.0,
+      "n_nok": 98,
+      "n_ok": 102,
+      "uncertain_frac": 0.84,
+      "mean_p_nok_on_ok_parts": 0.023927647058823526,
+      "mean_p_nok_on_nok_parts": 0.024317857142857148
+    },
+    {
+      "gain": 0.1,
+      "n": 200,
+      "fn_rate": 1.0,
+      "fp_rate": 0.0,
+      "n_nok": 109,
+      "n_ok": 91,
+      "uncertain_frac": 0.14,
+      "mean_p_nok_on_ok_parts": 0.017479890109890112,
+      "mean_p_nok_on_nok_parts": 0.017847247706422018
+    },
+    {
+      "gain": 0.07,
+      "n": 200,
+      "fn_rate": 1.0,
+      "fp_rate": 0.0,
+      "n_nok": 110,
+      "n_ok": 90,
+      "uncertain_frac": 0.1,
+      "mean_p_nok_on_ok_parts": 0.01720788888888889,
+      "mean_p_nok_on_nok_parts": 0.016953
+    },
+    {
+      "gain": 0.05,
+      "n": 200,
+      "fn_rate": 1.0,
+      "fp_rate": 0.0,
+      "n_nok": 104,
+      "n_ok": 96,
+      "uncertain_frac": 0.19,
+      "mean_p_nok_on_ok_parts": 0.018146770833333336,
+      "mean_p_nok_on_nok_parts": 0.017999519230769232
+    }
+  ],
+  "e7": {
+    "parts": 3000,
+    "transitions": [
+      [
+        "INIT",
+        "RUNNING",
+        "rate 0.045 over 22 parts"
+      ]
+    ],
+    "teardown_transitions": [
+      [
+        "RUNNING",
+        "OFFLINE",
+        "broker link lost"
+      ]
+    ],
+    "false_state_changes_in_run": 0,
+    "cusum_alarms": 0,
+    "observed_reject_rate": 0.019333333333333334,
+    "truth_defect_rate": 0.019333333333333334,
+    "label_matches_truth": 1.0
+  },
+  "e8": {
+    "runs": [
+      {
+        "run": "e8_explain_inline_l100_r0",
+        "load": "l100",
+        "variant": "inline",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 154.7371682,
+        "flow": {
+          "emitted": 2000,
+          "processed": 1585,
+          "dropped_overflow": 415,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 763,
+        "gradcam_ms_mean": 15.916579292267366,
+        "nok_parts": 743,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3458.0,
+          "freq_all_cores_mean_mhz": 2205.0,
+          "freq_min_mhz": 399.0,
+          "freq_max_mhz": 4402.0,
+          "freq_samples": 60
+        }
+      },
+      {
+        "run": "e8_explain_inline_l100_r1",
+        "load": "l100",
+        "variant": "inline",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 154.8564448,
+        "flow": {
+          "emitted": 2000,
+          "processed": 1585,
+          "dropped_overflow": 415,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 786,
+        "gradcam_ms_mean": 15.720966921119594,
+        "nok_parts": 763,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3367.0,
+          "freq_all_cores_mean_mhz": 2094.0,
+          "freq_min_mhz": 398.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 60
+        }
+      },
+      {
+        "run": "e8_explain_inline_l100_r2",
+        "load": "l100",
+        "variant": "inline",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 155.0853292,
+        "flow": {
+          "emitted": 2000,
+          "processed": 1573,
+          "dropped_overflow": 427,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 789,
+        "gradcam_ms_mean": 15.685285171102663,
+        "nok_parts": 789,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3398.0,
+          "freq_all_cores_mean_mhz": 2051.0,
+          "freq_min_mhz": 396.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 60
+        }
+      },
+      {
+        "run": "e8_explain_inline_l20_r0",
+        "load": "l20",
+        "variant": "inline",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 12.542703849999999,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 115,
+        "gradcam_ms_mean": 16.180521739130434,
+        "nok_parts": 107,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3267.0,
+          "freq_all_cores_mean_mhz": 1347.0,
+          "freq_min_mhz": 395.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 81
+        }
+      },
+      {
+        "run": "e8_explain_inline_l20_r1",
+        "load": "l20",
+        "variant": "inline",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 12.309010999999995,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 112,
+        "gradcam_ms_mean": 15.912410714285715,
+        "nok_parts": 102,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3096.0,
+          "freq_all_cores_mean_mhz": 1295.0,
+          "freq_min_mhz": 396.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 80
+        }
+      },
+      {
+        "run": "e8_explain_inline_l20_r2",
+        "load": "l20",
+        "variant": "inline",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 12.620772299999999,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 133,
+        "gradcam_ms_mean": 15.826917293233079,
+        "nok_parts": 133,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 2912.0,
+          "freq_all_cores_mean_mhz": 1219.0,
+          "freq_min_mhz": 400.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 80
+        }
+      },
+      {
+        "run": "e8_explain_process_l100_r0",
+        "load": "l100",
+        "variant": "process",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 11.8449176,
+        "flow": {
+          "emitted": 2000,
+          "processed": 2000,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 925,
+        "gradcam_ms_mean": 18.195145945945946,
+        "nok_parts": 934,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3345.0,
+          "freq_all_cores_mean_mhz": 2404.0,
+          "freq_min_mhz": 400.0,
+          "freq_max_mhz": 4401.0,
+          "freq_samples": 63
+        }
+      },
+      {
+        "run": "e8_explain_process_l100_r1",
+        "load": "l100",
+        "variant": "process",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 11.258729200000001,
+        "flow": {
+          "emitted": 2000,
+          "processed": 2000,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 946,
+        "gradcam_ms_mean": 18.665010570824524,
+        "nok_parts": 962,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3395.0,
+          "freq_all_cores_mean_mhz": 2423.0,
+          "freq_min_mhz": 399.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 63
+        }
+      },
+      {
+        "run": "e8_explain_process_l100_r2",
+        "load": "l100",
+        "variant": "process",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 11.900305699999999,
+        "flow": {
+          "emitted": 2000,
+          "processed": 2000,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 968,
+        "gradcam_ms_mean": 18.599938016528924,
+        "nok_parts": 1012,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3312.0,
+          "freq_all_cores_mean_mhz": 2286.0,
+          "freq_min_mhz": 397.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 63
+        }
+      },
+      {
+        "run": "e8_explain_process_l20_r0",
+        "load": "l20",
+        "variant": "process",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 12.764502749999998,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 115,
+        "gradcam_ms_mean": 17.723304347826087,
+        "nok_parts": 107,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3191.0,
+          "freq_all_cores_mean_mhz": 1435.0,
+          "freq_min_mhz": 396.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 83
+        }
+      },
+      {
+        "run": "e8_explain_process_l20_r1",
+        "load": "l20",
+        "variant": "process",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 13.12714105,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 112,
+        "gradcam_ms_mean": 17.76857142857143,
+        "nok_parts": 102,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3274.0,
+          "freq_all_cores_mean_mhz": 1394.0,
+          "freq_min_mhz": 399.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 85
+        }
+      },
+      {
+        "run": "e8_explain_process_l20_r2",
+        "load": "l20",
+        "variant": "process",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 13.207889749999998,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 133,
+        "gradcam_ms_mean": 18.244511278195493,
+        "nok_parts": 133,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3182.0,
+          "freq_all_cores_mean_mhz": 1376.0,
+          "freq_min_mhz": 398.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 84
+        }
+      },
+      {
+        "run": "e8_explain_thread_l100_r0",
+        "load": "l100",
+        "variant": "thread",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 12.849685449999999,
+        "flow": {
+          "emitted": 2000,
+          "processed": 2000,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 918,
+        "gradcam_ms_mean": 19.261176470588236,
+        "nok_parts": 934,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3335.0,
+          "freq_all_cores_mean_mhz": 2400.0,
+          "freq_min_mhz": 399.0,
+          "freq_max_mhz": 4417.0,
+          "freq_samples": 61
+        }
+      },
+      {
+        "run": "e8_explain_thread_l100_r1",
+        "load": "l100",
+        "variant": "thread",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 13.23541005,
+        "flow": {
+          "emitted": 2000,
+          "processed": 2000,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 937,
+        "gradcam_ms_mean": 19.285795090715048,
+        "nok_parts": 962,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3218.0,
+          "freq_all_cores_mean_mhz": 2367.0,
+          "freq_min_mhz": 398.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 61
+        }
+      },
+      {
+        "run": "e8_explain_thread_l100_r2",
+        "load": "l100",
+        "variant": "thread",
+        "rate": 100.0,
+        "defect_rate": 0.5,
+        "e2e_p95_ms": 13.082415549999999,
+        "flow": {
+          "emitted": 2000,
+          "processed": 2000,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 971,
+        "gradcam_ms_mean": 18.79409886714727,
+        "nok_parts": 1012,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3224.0,
+          "freq_all_cores_mean_mhz": 2340.0,
+          "freq_min_mhz": 400.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 61
+        }
+      },
+      {
+        "run": "e8_explain_thread_l20_r0",
+        "load": "l20",
+        "variant": "thread",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 13.017602649999997,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 115,
+        "gradcam_ms_mean": 17.627304347826087,
+        "nok_parts": 107,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3143.0,
+          "freq_all_cores_mean_mhz": 1367.0,
+          "freq_min_mhz": 399.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 81
+        }
+      },
+      {
+        "run": "e8_explain_thread_l20_r1",
+        "load": "l20",
+        "variant": "thread",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 12.833313699999998,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 112,
+        "gradcam_ms_mean": 16.742946428571432,
+        "nok_parts": 102,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 3090.0,
+          "freq_all_cores_mean_mhz": 1270.0,
+          "freq_min_mhz": 396.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 80
+        }
+      },
+      {
+        "run": "e8_explain_thread_l20_r2",
+        "load": "l20",
+        "variant": "thread",
+        "rate": 20.0,
+        "defect_rate": 0.2,
+        "e2e_p95_ms": 13.295988,
+        "flow": {
+          "emitted": 600,
+          "processed": 600,
+          "dropped_overflow": 0,
+          "dropped_stale": 0,
+          "other_error": 0,
+          "unaccounted": 0
+        },
+        "explanations_published": 133,
+        "gradcam_ms_mean": 16.77345864661654,
+        "nok_parts": 133,
+        "cpu": {
+          "governor": "powersave",
+          "energy_performance_preference": "balance_performance",
+          "cpuinfo_max_khz": "4400000",
+          "freq_busiest_core_mean_mhz": 2970.0,
+          "freq_all_cores_mean_mhz": 1252.0,
+          "freq_min_mhz": 396.0,
+          "freq_max_mhz": 4400.0,
+          "freq_samples": 81
+        }
+      }
+    ],
+    "pooled": {
+      "l100_inline": {
+        "parts": 4743,
+        "e2e_obs_ms": {
+          "n": 4743,
+          "mean": 142.23789808075057,
+          "std": 17.41593543310815,
+          "min": 5.371471,
+          "p50": 145.960035,
+          "p95": 154.9087936,
+          "p99": 160.7571726,
+          "max": 250.356282
+        },
+        "queue_ms": {
+          "n": 4743,
+          "mean": 135.55974666013074,
+          "std": 17.009944692379836,
+          "min": 0.047682,
+          "p50": 139.784386,
+          "p95": 148.93828699999997,
+          "p99": 149.99089302,
+          "max": 234.623758
+        }
+      },
+      "l20_inline": {
+        "parts": 1800,
+        "e2e_obs_ms": {
+          "n": 1800,
+          "mean": 9.758445819999999,
+          "std": 3.954857782910158,
+          "min": 5.408042,
+          "p50": 9.8206045,
+          "p95": 12.446155049999998,
+          "p99": 16.811770139999986,
+          "max": 49.288739
+        },
+        "queue_ms": {
+          "n": 1800,
+          "mean": 0.1931901222222222,
+          "std": 0.08934171936696689,
+          "min": 0.050769,
+          "p50": 0.1781245,
+          "p95": 0.35667534999999995,
+          "p99": 0.49169529999999995,
+          "max": 0.772382
+        }
+      },
+      "l100_process": {
+        "parts": 6000,
+        "e2e_obs_ms": {
+          "n": 6000,
+          "mean": 8.3630708385,
+          "std": 2.6103043723331423,
+          "min": 5.020045,
+          "p50": 7.522493000000001,
+          "p95": 11.6900217,
+          "p99": 14.514449260000012,
+          "max": 20.791235
+        },
+        "queue_ms": {
+          "n": 6000,
+          "mean": 0.17647417983333336,
+          "std": 0.4549012433979427,
+          "min": 0.042663,
+          "p50": 0.0958185,
+          "p95": 0.5821580500000001,
+          "p99": 2.0142456200000023,
+          "max": 8.261505
+        }
+      },
+      "l20_process": {
+        "parts": 1800,
+        "e2e_obs_ms": {
+          "n": 1800,
+          "mean": 9.575597224444444,
+          "std": 2.730338628190839,
+          "min": 5.193402,
+          "p50": 9.8252565,
+          "p95": 13.089768199999998,
+          "p99": 14.70965237,
+          "max": 42.982461
+        },
+        "queue_ms": {
+          "n": 1800,
+          "mean": 0.19616226000000003,
+          "std": 0.094934491697621,
+          "min": 0.052051,
+          "p50": 0.1832935,
+          "p95": 0.3695202999999999,
+          "p99": 0.48404697,
+          "max": 1.249735
+        }
+      },
+      "l100_thread": {
+        "parts": 6000,
+        "e2e_obs_ms": {
+          "n": 6000,
+          "mean": 8.935402965333333,
+          "std": 2.958741601424533,
+          "min": 5.087597,
+          "p50": 8.9016185,
+          "p95": 13.073622550000001,
+          "p99": 20.5193224,
+          "max": 30.607731
+        },
+        "queue_ms": {
+          "n": 6000,
+          "mean": 0.32867527616666664,
+          "std": 0.7644109146445232,
+          "min": 0.042069,
+          "p50": 0.08663950000000001,
+          "p95": 1.7713846500000001,
+          "p99": 3.68330321,
+          "max": 10.343337
+        }
+      },
+      "l20_thread": {
+        "parts": 1800,
+        "e2e_obs_ms": {
+          "n": 1800,
+          "mean": 9.699849455555555,
+          "std": 3.762308540156192,
+          "min": 5.394896,
+          "p50": 9.689660499999999,
+          "p95": 12.995092849999999,
+          "p99": 16.210791759999992,
+          "max": 49.084487
+        },
+        "queue_ms": {
+          "n": 1800,
+          "mean": 0.1923958311111111,
+          "std": 0.0920417718354651,
+          "min": 0.050239,
+          "p50": 0.174566,
+          "p95": 0.36964779999999997,
+          "p99": 0.48446458000000003,
+          "max": 0.843498
+        }
+      }
+    },
+    "dropped_overflow_total": {
+      "l100_inline": 1257,
+      "l20_inline": 0,
+      "l100_process": 0,
+      "l20_process": 0,
+      "l100_thread": 0,
+      "l20_thread": 0
+    },
+    "emitted_total": {
+      "l100_inline": 6000,
+      "l20_inline": 1800,
+      "l100_process": 6000,
+      "l20_process": 1800,
+      "l100_thread": 6000,
+      "l20_thread": 1800
+    }
+  },
+  "classifier": {
+    "dataset": "Kaggle casting product image data (ravirajsinh45), official train/test split, 15 % of train held out for validation",
+    "n_val": 994,
+    "n_train": 5639,
+    "n_test": 715,
+    "epochs": 6,
+    "seed": 7,
+    "confusion": {
+      "tp": 450,
+      "fn": 3,
+      "fp": 0,
+      "tn": 262
+    },
+    "accuracy": 0.9958041958041958,
+    "fnr_miss_rate": 0.006622516556291391,
+    "fpr_false_alarm_rate": 0.0,
+    "at_line_prior": {
+      "defect_rate": 0.02,
+      "expected_reject_rate": 0.019867549668874173,
+      "precision": 1.0
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.13431081706372283,
+        "val_acc": 0.9839034080505371
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.04732625237774248,
+        "val_acc": 0.9939637780189514
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.033264455954812096,
+        "val_acc": 0.9909456968307495
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.014940736851370581,
+        "val_acc": 0.9949698448181152
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.009008762410594744,
+        "val_acc": 0.9909456968307495
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.008515923264783683,
+        "val_acc": 0.9969819188117981
+      }
+    ],
+    "train_seconds": 275.9328660964966,
+    "torch": "2.14.0+cu130"
+  }
+}

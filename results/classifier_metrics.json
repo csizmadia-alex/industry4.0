@@ -1,0 +1,56 @@
+{
+  "dataset": "Kaggle casting product image data (ravirajsinh45), official train/test split, 15 % of train held out for validation",
+  "n_val": 994,
+  "n_train": 5639,
+  "n_test": 715,
+  "epochs": 6,
+  "seed": 7,
+  "confusion": {
+    "tp": 450,
+    "fn": 3,
+    "fp": 0,
+    "tn": 262
+  },
+  "accuracy": 0.9958041958041958,
+  "fnr_miss_rate": 0.006622516556291391,
+  "fpr_false_alarm_rate": 0.0,
+  "at_line_prior": {
+    "defect_rate": 0.02,
+    "expected_reject_rate": 0.019867549668874173,
+    "precision": 1.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.13431081706372283,
+      "val_acc": 0.9839034080505371
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.04732625237774248,
+      "val_acc": 0.9939637780189514
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.033264455954812096,
+      "val_acc": 0.9909456968307495
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.014940736851370581,
+      "val_acc": 0.9949698448181152
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.009008762410594744,
+      "val_acc": 0.9909456968307495
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.008515923264783683,
+      "val_acc": 0.9969819188117981
+    }
+  ],
+  "train_seconds": 275.9328660964966,
+  "torch": "2.14.0+cu130"
+}
